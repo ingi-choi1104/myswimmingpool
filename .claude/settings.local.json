@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd:*)",
+      "WebSearch",
+      "WebFetch(domain:www.data.go.kr)",
+      "WebFetch(domain:data.gg.go.kr)",
+      "WebFetch(domain:www.bigdata-map.kr)",
+      "WebFetch(domain:mcst.go.kr)",
+      "WebFetch(domain:data.seoul.go.kr)",
+      "WebFetch(domain:www.localdata.go.kr)",
+      "WebFetch(domain:www.korswim.co.kr)",
+      "WebFetch(domain:www.mcst.go.kr)",
+      "Bash(python3:*)",
+      "Bash(pip install:*)",
+      "Bash(python:*)",
+      "Bash(dart pub:*)",
+      "Bash(D:/FlutterCache/pub/bin/flutterfire configure:*)",
+      "Bash(cmd.exe /c \"D:\\\\\\\\FlutterCache\\\\\\\\pub\\\\\\\\bin\\\\\\\\flutterfire.bat configure\")",
+      "Bash(where firebase:*)",
+      "Bash(where firebase.cmd)",
+      "Bash(where npm:*)",
+      "Bash(cmd.exe /c \"firebase projects:list --json 2>&1\")",
+      "Bash(firebase:*)",
+      "Bash(cmd.exe /c \"set \\\\\"PATH=%PATH%;D:\\\\FlutterCache\\\\pub\\\\bin\\\\\" && cd /d D:\\\\Files\\\\Flutter\\\\myswimmingpool && flutterfire configure --project=myswimmingpool-8cbb7 --platforms=android --android-package-name=com.dobby.myswimmingpool --yes\" 2>&1)",
+      "Bash(export PATH=\"$PATH:/d/FlutterCache/pub/bin\")",
+      "Bash(flutterfire.bat configure:*)",
+      "Bash(where gcloud:*)",
+      "Bash(flutter pub:*)",
+      "Bash(flutter build:*)",
+      "Bash(flutter analyze:*)",
+      "Bash(./gradlew signingReport)"
+    ]
+  }
+}

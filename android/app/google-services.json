@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "734286868808",
+    "project_id": "myswimmingpool-8cbb7",
+    "storage_bucket": "myswimmingpool-8cbb7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:734286868808:android:1b9a912c52aa9b616d437d",
+        "android_client_info": {
+          "package_name": "com.dobby.myswimmingpool"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "734286868808-l3amjdk0h4r01g5o9kujj880tc645ku8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.dobby.myswimmingpool",
+            "certificate_hash": "373c66b8d5a4884725bfea678f9faf28a96ae262"
+          }
+        },
+        {
+          "client_id": "734286868808-24dlcslasi0sh6qrsmqn6g8vjp8fvaqk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmAU-lm2zNg7Z-IWB17S1WoFiOAaxRcrQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "734286868808-24dlcslasi0sh6qrsmqn6g8vjp8fvaqk.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
