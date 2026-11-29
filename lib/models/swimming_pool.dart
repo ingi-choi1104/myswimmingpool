@@ -2,6 +2,8 @@ import 'dart:math';
 
 class SwimmingPool {
   final int? id;
+  /// pools.json에서 부여한 안정적 식별자(주소 기반 해시). 데이터 재수집·동기화에도 유지된다.
+  final String? poolId;
   final String name;
   final String address;
   final String region; // 시/도
@@ -21,6 +23,7 @@ class SwimmingPool {
 
   const SwimmingPool({
     this.id,
+    this.poolId,
     required this.name,
     required this.address,
     required this.region,
@@ -39,6 +42,12 @@ class SwimmingPool {
 
   bool get hasLaneInfo => laneLength != null && laneCount != null;
   bool get hasCoordinates => latitude != null && longitude != null;
+
+  /// 수영장별 데이터(즐겨찾기·리뷰·운영정보)를 식별하는 안정적 키.
+  ///
+  /// DB의 id는 Firebase 동기화(deleteAll+insertAll)마다 재발급되어 바뀌므로 쓸 수 없다.
+  /// pools.json에 심어둔 [poolId]를 우선 사용하고, 없으면 이름+주소로 대체한다.
+  String get stableKey => poolId ?? '$name|$address';
 
   /// Haversine 공식으로 두 좌표 간 거리(km) 계산
   double? distanceTo(double lat, double lon) {
@@ -60,6 +69,7 @@ class SwimmingPool {
   Map<String, dynamic> toMap() {
     return {
       if (id != null) 'id': id,
+      'pool_id': poolId,
       'name': name,
       'address': address,
       'region': region,
@@ -79,6 +89,7 @@ class SwimmingPool {
   factory SwimmingPool.fromMap(Map<String, dynamic> map) {
     return SwimmingPool(
       id: map['id'] as int?,
+      poolId: map['pool_id'] as String?,
       name: map['name'] as String,
       address: map['address'] as String,
       region: map['region'] as String,
@@ -103,6 +114,7 @@ class SwimmingPool {
 
   SwimmingPool copyWith({
     int? id,
+    String? poolId,
     String? name,
     String? address,
     String? region,
@@ -120,6 +132,7 @@ class SwimmingPool {
   }) {
     return SwimmingPool(
       id: id ?? this.id,
+      poolId: poolId ?? this.poolId,
       name: name ?? this.name,
       address: address ?? this.address,
       region: region ?? this.region,

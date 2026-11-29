@@ -1,0 +1,3537 @@
+{
+  "generatedAt": "2026-11-28T05:50:49.352822+00:00",
+  "focusedRegion": {
+    "region": "경기도",
+    "city": "부천시",
+    "label": "부천 공공수영장 3곳",
+    "poolIds": [
+      "pb5293017e0",
+      "p20a0e3f1ca",
+      "p08c5055bb9"
+    ]
+  },
+  "operations": [
+    {
+      "poolId": "p02251dcb3f",
+      "sourceTitle": "종로구민회관 2026년 12월 프로그램·보수공사 연장 안내",
+      "sunday": "12/7 재개 이후 일일 자유수영 10:00~11:50 / 13:00~14:50",
+      "notes": "상시 FAQ만 적용하지 않고 11/17 게시된 12월 안내의 재개일을 우선 반영. 재개 예정일은 운영기관의 추가 공지 확인 필요.",
+      "weekday": "12/6까지 수영장 보수 휴장. 12/7부터 월정기 자유수영 16:00~16:50 (등록 필요, 평일 일일입장 미확인)",
+      "holiday": "법정공휴일 휴관 (12/25 성탄절 포함)",
+      "sourceType": "official_operator",
+      "schedule": {
+        "holidayPolicy": "closed",
+        "verifiedOn": "2026-11-28",
+        "entryConditions": [
+          "36개월 이상 이용 가능 · 유아 방수기저귀 착용",
+          "미취학 아동은 동성 성인 보호자와 함께 입장",
+          "회차 시작 30분 전 발권 · 정원 마감 시 입장 불가"
+        ],
+        "validUntil": "2026-12-31",
+        "closedDates": [
+          "2026-11-28",
+          "2026-11-29",
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04",
+          "2026-12-05",
+          "2026-12-06"
+        ],
+        "sessions": [
+          {
+            "access": "monthly",
+            "end": "16:50",
+            "restriction": "월정기 등록 · 성인 · 자유형 이상",
+            "start": "16:00",
+            "validFrom": "2026-12-07",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "11:50",
+            "restriction": "각 회차 정원 100명 · 선착순",
+            "start": "10:00",
+            "validFrom": "2026-12-07",
+            "weekdays": [
+              6,
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "14:50",
+            "restriction": "각 회차 정원 100명 · 선착순",
+            "start": "13:00",
+            "validFrom": "2026-12-07",
+            "weekdays": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "evidenceIds": [
+        "jongno_december",
+        "jongno_swim_december",
+        "jongno_swim_december_p2",
+        "jongno_closed_december",
+        "jongno_access",
+        "jongno_location"
+      ],
+      "sourceUrl": "https://www.ijongno.co.kr/www/136?action=read&action-value=808dce4ad82f7811b6ff8f6a50fc8c34",
+      "saturday": "12/7 재개 이후 일일 자유수영 10:00~11:50 / 13:00~14:50",
+      "closedDays": "보수공사 연장: 확인일(11/28)부터 12/6까지 수영 프로그램 휴장, 12/7 재개 예정. 법정공휴일 휴관.",
+      "updatedAt": "2026-11-28T05:49:42.628Z",
+      "schemaVersion": 1,
+      "poolAddress": "서울특별시 종로구 지봉로5길 7-5",
+      "verifiedOn": "2026-11-28",
+      "informationType": "free_swim_sessions",
+      "poolName": "종로구민회관수영장",
+      "submittedByName": "공식 운영기관 안내",
+      "sourceUrls": [
+        "https://www.ijongno.co.kr/www/136?action=read&action-value=808dce4ad82f7811b6ff8f6a50fc8c34",
+        "https://www.ijongno.co.kr/File/Download/6c9c2bf454dff5429a412468059abefb?read",
+        "https://www.ijongno.co.kr/File/Download/ef1e75ed9fcb795ae8397cb1022f0ad4?read",
+        "https://www.ijongno.co.kr/File/Download/2739ab7d57f53fd89a8dfd1d42537b4c?read",
+        "https://www.ijongno.co.kr/fmcs/32",
+        "https://www.ijongno.co.kr/fmcs/29"
+      ],
+      "verifiedAt": "2026-11-28T05:49:42.628Z"
+    },
+    {
+      "poolId": "p08c5055bb9",
+      "sourceTitle": "부천도시공사 부천국민체육센터 회원이용안내·일일입장",
+      "informationType": "free_swim_sessions",
+      "closedDays": "매월 둘째·넷째·다섯째 일요일, 새해 첫날·설날·추석 명절연휴, 선거일, 대체공휴일 등.",
+      "submittedByName": "공식 안내 확인 (2026-11-28)",
+      "poolName": "부천국민체육센터 수영장",
+      "verifiedAt": "2026-11-27T15:40:02Z",
+      "schemaVersion": 1,
+      "sourceUrls": [
+        "https://www.best.or.kr/fmcs/1032"
+      ],
+      "verifiedOn": "2026-11-28",
+      "sunday": "첫째·셋째 일요일 운영 시 자유수영 09:00~09:50 / 10:00~10:50 / 12:00~12:50 / 13:00~13:50 / 15:00~15:50 / 16:00~16:50 (특별휴관일 제외)",
+      "saturday": "자유수영 09:00~09:50 / 10:00~10:50 / 12:00~12:50 / 13:00~13:50 / 15:00~15:50 / 16:00~16:50",
+      "poolAddress": "경기도 부천시 원미구 석천로 293",
+      "schedule": {
+        "holidaySessions": [
+          {
+            "access": "daily",
+            "end": "09:50",
+            "start": "09:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "10:50",
+            "start": "10:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "12:50",
+            "start": "12:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "13:50",
+            "start": "13:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "15:50",
+            "start": "15:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "16:50",
+            "start": "16:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        "holidayPolicy": "sessions",
+        "entryConditions": [
+          "유아 및 어린이 신장 130cm 미만 입장 불가"
+        ],
+        "closedHolidayTags": [
+          "new_year",
+          "seollal",
+          "chuseok",
+          "election",
+          "substitute"
+        ],
+        "closedSundayOrdinals": [
+          2,
+          4,
+          5
+        ],
+        "verifiedOn": "2026-11-28",
+        "sessions": [
+          {
+            "access": "daily",
+            "end": "08:50",
+            "start": "08:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "12:50",
+            "start": "12:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "13:50",
+            "start": "13:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "18:50",
+            "start": "18:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "21:50",
+            "start": "21:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "09:50",
+            "start": "09:00",
+            "weekdays": [
+              6,
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "10:50",
+            "start": "10:00",
+            "weekdays": [
+              6,
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "12:50",
+            "start": "12:00",
+            "weekdays": [
+              6,
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "13:50",
+            "start": "13:00",
+            "weekdays": [
+              6,
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "15:50",
+            "start": "15:00",
+            "weekdays": [
+              6,
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "16:50",
+            "start": "16:00",
+            "weekdays": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "weekday": "자유수영 08:00~08:50 / 12:00~12:50 / 13:00~13:50 / 18:00~18:50 / 21:00~21:50",
+      "notes": "공식 안내상 유아 및 어린이 신장 130cm 미만 입장 불가.",
+      "holiday": "운영하는 공휴일은 토요일 회차와 동일. 새해 첫날·명절연휴·선거일·대체공휴일 등은 휴관.",
+      "sourceUrl": "https://www.best.or.kr/fmcs/1032",
+      "sourceType": "official_operator",
+      "updatedAt": "2026-11-27T15:40:02Z"
+    },
+    {
+      "poolId": "p0a8d80cbc7",
+      "verifiedOn": "2026-11-28",
+      "saturday": "수영장 시설 운영 06:00~20:00 (자유수영 세부 회차 별도 확인)",
+      "sunday": "수영장 시설 운영 06:00~18:00 (자유수영 세부 회차 별도 확인)",
+      "sourceUrls": [
+        "https://www.busan.go.kr/stadium/swimnotice2"
+      ],
+      "verifiedAt": "2026-11-27T15:40:02Z",
+      "schemaVersion": 1,
+      "poolName": "강서체육공원 수영장",
+      "holiday": "수영장 시설 운영 06:00~18:00 (월요일 휴무·별도 휴무 공지 우선)",
+      "closedDays": "매주 월요일 휴무. 월별 운영시간·추가 휴무일은 공식 공지 확인.",
+      "weekday": "수영장 시설 운영 화~금 06:00~20:00, 월요일 휴관 (자유수영 세부 회차는 월별 공지 확인)",
+      "poolAddress": "부산광역시 강서구 대저1동",
+      "sourceType": "official_operator",
+      "sourceUrl": "https://www.busan.go.kr/stadium/swimnotice2",
+      "informationType": "facility_hours",
+      "updatedAt": "2026-11-27T15:40:02Z",
+      "submittedByName": "공식 안내 확인 (2026-11-28)",
+      "sourceTitle": "부산광역시 체육시설관리사업소 강서체육공원 수영장 운영시간",
+      "schedule": {
+        "holidayPolicy": "unknown",
+        "verifiedOn": "2026-11-28",
+        "closedWeekdays": [
+          1
+        ],
+        "sessions": []
+      }
+    },
+    {
+      "poolId": "p10449e432b",
+      "submittedByName": "공식 안내 확인 (2026-11-28)",
+      "closedDays": "매주 일요일 및 공휴일. 재난·시설 보수 등으로 임시 휴관 가능.",
+      "informationType": "facility_hours_and_swim_sessions",
+      "schedule": {
+        "closedWeekdays": [
+          7
+        ],
+        "sessions": [],
+        "verifiedOn": "2026-11-28",
+        "holidayPolicy": "closed"
+      },
+      "verifiedOn": "2026-11-28",
+      "weekday": "시설 운영 06:00~21:50 (자유수영 회차는 별도 확인)",
+      "sourceTitle": "강서구시설관리공단 마곡레포츠센터 시설소개",
+      "holiday": "휴관",
+      "sourceUrls": [
+        "https://sport.gssi.or.kr/page/sisul/05/"
+      ],
+      "verifiedAt": "2026-11-27T15:27:09Z",
+      "poolName": "마곡레포츠센터",
+      "sunday": "휴관",
+      "schemaVersion": 1,
+      "saturday": "수영 운영 07:00~08:50 / 10:00~11:50 / 13:00~14:50 (접수·입장 조건 별도 확인)",
+      "sourceUrl": "https://sport.gssi.or.kr/page/sisul/05/",
+      "updatedAt": "2026-11-27T15:27:09Z",
+      "poolAddress": "서울특별시 강서구 양천로 251 (마곡동, 지하1층)",
+      "sourceType": "official_operator"
+    },
+    {
+      "poolId": "p19e248f670",
+      "saturday": "일일 자유수영 13:00~14:50 / 15:00~16:50",
+      "sunday": "매월 두 번째 일요일만 자유수영 09:00~10:50 / 11:00~12:50 / 13:00~14:50 / 15:00~16:50",
+      "poolName": "동작구민체육센터수영장",
+      "sourceType": "official_operator",
+      "sourceTitle": "동작구시설관리공단 동작구민체육센터 수영장·이용안내",
+      "schemaVersion": 1,
+      "closedDays": "법정공휴일 및 일요일 (매월 두 번째 일요일만 운영).",
+      "holiday": "휴관",
+      "updatedAt": "2026-11-27T15:27:09Z",
+      "verifiedAt": "2026-11-27T15:27:09Z",
+      "sourceUrl": "https://sports.idongjak.or.kr/home/42",
+      "sourceUrls": [
+        "https://sports.idongjak.or.kr/home/42",
+        "https://sports.idongjak.or.kr/home/54"
+      ],
+      "weekday": "일일 자유수영 금요일 19:00~21:50. 월~금 13:00~13:50은 월정기 등록 프로그램.",
+      "submittedByName": "공식 안내 확인 (2026-11-28)",
+      "verifiedOn": "2026-11-28",
+      "poolAddress": "서울특별시 동작구 여의대방로16길 53 동작구민체육센터",
+      "schedule": {
+        "sessions": [
+          {
+            "access": "daily",
+            "end": "21:50",
+            "start": "19:00",
+            "weekdays": [
+              5
+            ]
+          },
+          {
+            "access": "monthly",
+            "end": "13:50",
+            "start": "13:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "14:50",
+            "start": "13:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "16:50",
+            "start": "15:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "10:50",
+            "start": "09:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "12:50",
+            "start": "11:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "14:50",
+            "start": "13:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "16:50",
+            "start": "15:00",
+            "weekdays": [
+              7
+            ]
+          }
+        ],
+        "holidayPolicy": "closed",
+        "closedSundayOrdinals": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "verifiedOn": "2026-11-28"
+      },
+      "informationType": "free_swim_sessions"
+    },
+    {
+      "poolId": "p1d485e65e2",
+      "verifiedAt": "2026-11-27T15:27:09Z",
+      "poolAddress": "서울특별시 강서구 화곡로65길 62  (등촌동)",
+      "sourceUrls": [
+        "https://sport.gssi.or.kr/page/sisul/01/"
+      ],
+      "weekday": "시설 운영 06:00~22:00 (자유수영 회차는 별도 확인)",
+      "holiday": "휴관",
+      "verifiedOn": "2026-11-28",
+      "saturday": "시설 운영 06:00~18:00 (자유수영 회차는 별도 확인)",
+      "submittedByName": "공식 안내 확인 (2026-11-28)",
+      "informationType": "facility_hours",
+      "closedDays": "매주 일요일 및 공휴일. 재난·시설 보수·공공행사 등으로 임시 휴관 또는 이용 제한 가능.",
+      "sunday": "휴관",
+      "poolName": "강서구민올림픽체육센터",
+      "sourceTitle": "강서구시설관리공단 강서구민올림픽체육센터 시설소개",
+      "sourceType": "official_operator",
+      "updatedAt": "2026-11-27T15:27:09Z",
+      "sourceUrl": "https://sport.gssi.or.kr/page/sisul/01/",
+      "schedule": {
+        "closedWeekdays": [
+          7
+        ],
+        "verifiedOn": "2026-11-28",
+        "holidayPolicy": "closed",
+        "sessions": []
+      },
+      "schemaVersion": 1
+    },
+    {
+      "poolId": "p1f4510e09f",
+      "saturday": "08:00~08:50는 월정기권 전용. 일일입장 12:00~12:50 / 16:00~17:50 (50분 수영·10분 휴식)",
+      "sunday": "동절기 11~3월 미운영. 그 외 첫째·셋째 일요일 10:00~11:50 / 13:00~14:50, 7~8월만 16:00~17:50 추가.",
+      "sourceUrl": "https://s.gfmc.kr/notice/detail/35",
+      "updatedAt": "2026-11-28T05:49:51.771Z",
+      "sourceTitle": "금천구민문화체육센터 자유수영 안내·12월 휴장 공지",
+      "poolName": "금천구민문화체육센터수영장",
+      "schemaVersion": 1,
+      "sourceType": "official_operator",
+      "submittedByName": "공식 운영기관 안내",
+      "evidenceIds": [
+        "geumcheon_swim_notice",
+        "geumcheon_swim_notice_image",
+        "geumcheon_closure",
+        "geumcheon_closure_image",
+        "geumcheon_info"
+      ],
+      "notes": "시설 소개의 5~10월 문구와 최신 자유수영 이미지의 11~3월 미운영 문구가 다르므로, 이 배치에서는 공통으로 확인된 동절기 11~3월과 현재 회차만 구조화. 4월은 확인 필요.",
+      "closedDays": "2026-12-16~12-31 수영장 전체·지하 샤워실·탈의실 휴장. 동절기(11~3월) 일요일 자유수영 미운영.",
+      "informationType": "free_swim_sessions",
+      "poolAddress": "서울특별시 금천구 독산로54길 188 금천구민문화체육센터",
+      "weekday": "일일 자유수영 08:00~08:50 / 12:00~12:50 / 18:00~18:50",
+      "holiday": "공휴일 운영 여부는 월별 공지 확인",
+      "verifiedOn": "2026-11-28",
+      "sourceUrls": [
+        "https://s.gfmc.kr/notice/detail/37",
+        "https://s.gfmc.kr/data/image/ckeditorImg.json?uid=7ed3e719-aac0-4a2d-8e4b-7117f6f4cba7&fileName=%EC%95%8C%EB%A6%BC%EC%A1%B4-+%EB%B3%B5%EC%82%AC%EB%B3%B8+%285%29.png",
+        "https://s.gfmc.kr/notice/detail/35",
+        "https://s.gfmc.kr/data/image/ckeditorImg.json?uid=88db97f0-1cd7-45a8-a5c5-7d00599387f2&fileName=%EC%88%98%EC%98%81%EC%9E%A5+12%EC%9B%94+%ED%9C%B4%EC%9E%A5+%282%29.png",
+        "https://www.gfmc.kr/page/business/sub05_030101.php"
+      ],
+      "verifiedAt": "2026-11-28T05:49:51.771Z",
+      "schedule": {
+        "validUntil": "2026-12-31",
+        "closedWeekdays": [
+          7
+        ],
+        "verifiedOn": "2026-11-28",
+        "closedDates": [
+          "2026-12-16",
+          "2026-12-17",
+          "2026-12-18",
+          "2026-12-19",
+          "2026-12-20",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-25",
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31"
+        ],
+        "holidayPolicy": "unknown",
+        "sessions": [
+          {
+            "access": "daily",
+            "end": "08:50",
+            "start": "08:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "12:50",
+            "start": "12:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "18:50",
+            "start": "18:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "monthly",
+            "end": "08:50",
+            "restriction": "월정기권 전용",
+            "start": "08:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "12:50",
+            "restriction": "50분 수영·10분 휴식",
+            "start": "12:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "16:50",
+            "restriction": "50분 수영·10분 휴식",
+            "start": "16:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "17:50",
+            "restriction": "50분 수영·10분 휴식",
+            "start": "17:00",
+            "weekdays": [
+              6
+            ]
+          }
+        ],
+        "entryConditions": [
+          "일일권은 이용 20분 전부터 현장 발권",
+          "보조용품 제한: 센터 킥판·오리발·튜브 등 금지, 개인 킥판·풀부이·구명조끼 허용",
+          "12/16~31 보수공사 기간에는 수영장 전체 이용 불가"
+        ]
+      }
+    },
+    {
+      "poolId": "p20a0e3f1ca",
+      "verifiedAt": "2026-11-27T15:40:02Z",
+      "saturday": "자유수영 06:00~06:50 / 07:00~07:50 / 09:00~09:50 / 10:00~10:50 / 12:00~12:50 / 13:00~13:50 / 15:00~15:50 / 16:00~16:50",
+      "sourceUrls": [
+        "https://www.best.or.kr/fmcs/236",
+        "https://www.best.or.kr/fmcs/56"
+      ],
+      "schemaVersion": 1,
+      "verifiedOn": "2026-11-28",
+      "sunday": "둘째·넷째 일요일 운영 시 자유수영 09:00~09:50 / 10:00~10:50 / 12:00~12:50 / 13:00~13:50 / 15:00~15:50 / 16:00~16:50 (특별휴관일 제외)",
+      "poolName": "복사골스포츠센터 수영장",
+      "closedDays": "매월 첫째·셋째·다섯째 일요일, 설날·추석 등 명절, 선거일, 임시공휴일 등.",
+      "poolAddress": "경기도 부천시 원미구 장말로 107",
+      "sourceType": "official_operator",
+      "informationType": "free_swim_sessions",
+      "schedule": {
+        "entryConditions": [
+          "만 48개월 미만 또는 신장 110cm 미만 입장 불가",
+          "만 4세~만 7세 미만 보호자 동반"
+        ],
+        "closedSundayOrdinals": [
+          1,
+          3,
+          5
+        ],
+        "verifiedOn": "2026-11-28",
+        "sessions": [
+          {
+            "access": "daily",
+            "end": "08:50",
+            "start": "08:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "12:50",
+            "start": "12:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "13:50",
+            "start": "13:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "18:50",
+            "start": "18:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "21:50",
+            "start": "21:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "06:50",
+            "start": "06:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "07:50",
+            "start": "07:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "09:50",
+            "start": "09:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "10:50",
+            "start": "10:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "12:50",
+            "start": "12:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "13:50",
+            "start": "13:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "15:50",
+            "start": "15:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "16:50",
+            "start": "16:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "09:50",
+            "start": "09:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "10:50",
+            "start": "10:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "12:50",
+            "start": "12:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "13:50",
+            "start": "13:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "15:50",
+            "start": "15:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "16:50",
+            "start": "16:00",
+            "weekdays": [
+              7
+            ]
+          }
+        ],
+        "closedHolidayTags": [
+          "seollal",
+          "chuseok",
+          "election",
+          "substitute"
+        ],
+        "holidayPolicy": "unknown"
+      },
+      "holiday": "운영하는 공휴일은 일요일 회차와 동일. 명절·선거일·임시공휴일 등 휴관은 월별 공지 확인.",
+      "sourceUrl": "https://www.best.or.kr/fmcs/236",
+      "sourceTitle": "부천도시공사 복사골스포츠센터 회원이용안내·자유수영 프로그램",
+      "submittedByName": "공식 안내 확인 (2026-11-28)",
+      "weekday": "자유수영 08:00~08:50 / 12:00~12:50 / 13:00~13:50 / 18:00~18:50 / 21:00~21:50",
+      "updatedAt": "2026-11-27T15:40:02Z"
+    },
+    {
+      "poolId": "p362ca517d6",
+      "holiday": "일요일·법정공휴일·근로자의 날 휴관",
+      "poolAddress": "서울특별시 서대문구 백련사길 39",
+      "sunday": "휴관",
+      "weekday": "시설 06:00~22:00. 자유수영 08시·15시는 월정기 등록제. 2026년 5월부터 평일 일일 자유수영 운영 종료.",
+      "schemaVersion": 1,
+      "poolName": "서대문문화체육회관실내수영장",
+      "closedDays": "일요일 및 법정공휴일(근로자의 날 포함)",
+      "evidenceIds": [
+        "seodaemun_swim_change",
+        "seodaemun_swim_change_image",
+        "seodaemun_info"
+      ],
+      "sourceUrls": [
+        "https://cs.sscmc.or.kr/sdmcs/14?action=read&action-value=a3bd41e24ed9914186484c4629dca781&page=3",
+        "https://cs.sscmc.or.kr/File/Download/268062222c0e3cec5dabaf2143353a3b",
+        "https://cs.sscmc.or.kr/sdmcs/25"
+      ],
+      "verifiedAt": "2026-11-28T05:49:50.530Z",
+      "saturday": "시설 06:00~18:00. 토요일 자유수영은 일일입장으로만 운영하며 정확한 회차는 원문 확인.",
+      "verifiedOn": "2026-11-28",
+      "submittedByName": "공식 운영기관 안내",
+      "sourceTitle": "서대문문화체육회관 평일 자유수영 운영변경 공지(2026년 5월 시행)",
+      "schedule": {
+        "entryConditions": [
+          "평일 자유수영은 월정기 등록 필요 · 일일입장 운영 종료",
+          "토요일은 일일입장 전용 · 방문 전 회차 확인"
+        ],
+        "holidayPolicy": "closed",
+        "closedWeekdays": [
+          7
+        ],
+        "requiresConfirmation": true,
+        "sessions": [],
+        "verifiedOn": "2026-11-28"
+      },
+      "informationType": "facility_hours_with_membership_note",
+      "notes": "평일 일일입장 종료 사실을 우선 반영. 공식 변경 공지에는 종료 시각 및 토요일 회차가 없어 임의 생성하지 않음.",
+      "updatedAt": "2026-11-28T05:49:50.530Z",
+      "sourceType": "official_operator",
+      "sourceUrl": "https://cs.sscmc.or.kr/sdmcs/14?action=read&action-value=a3bd41e24ed9914186484c4629dca781&page=3"
+    },
+    {
+      "poolId": "p4155747085",
+      "saturday": "일일 자유수영 08:00~08:50 / 09:00~09:50 / 10:00~10:50 / 11:00~11:50 / 13:00~13:50 / 14:00~14:50 / 16:00~16:50 / 17:00~17:50",
+      "sunday": "매월 둘째·넷째 일요일 10:00~10:50 / 11:00~11:50 / 13:00~13:50 / 14:00~14:50 / 15:00~15:50 / 16:00~16:50",
+      "verifiedOn": "2026-11-28",
+      "sourceUrls": [
+        "https://yssports.yong-san.or.kr/www/127",
+        "https://yssports.yong-san.or.kr/www/107?page=3"
+      ],
+      "verifiedAt": "2026-11-28T05:49:46.491Z",
+      "poolName": "용산구문화체육센터수영장",
+      "evidenceIds": [
+        "yongsan_swim",
+        "yongsan_faq"
+      ],
+      "closedDays": "일요일 자유수영은 둘째·넷째만 운영. 공휴일 및 임시 변경은 원문 확인.",
+      "schemaVersion": 1,
+      "sourceUrl": "https://yssports.yong-san.or.kr/www/127",
+      "poolAddress": "서울특별시 용산구 백범로 350",
+      "updatedAt": "2026-11-28T05:49:46.491Z",
+      "informationType": "free_swim_sessions",
+      "submittedByName": "공식 운영기관 안내",
+      "sourceType": "official_operator",
+      "holiday": "공휴일 자유수영 운영 여부 별도 확인",
+      "notes": "월정기권도 일요일에는 일일 발권 필요. 평일 08시를 비회원 일일입장 회차로 표시하지 않음.",
+      "weekday": "월~금 08:00~08:50는 월정기권 전용. 일일 자유수영: 월·수·금 15:00~15:50 / 화·목 12:00~12:50",
+      "schedule": {
+        "sessions": [
+          {
+            "access": "monthly",
+            "end": "08:50",
+            "restriction": "월정기권 전용",
+            "start": "08:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "15:50",
+            "start": "15:00",
+            "weekdays": [
+              1,
+              3,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "12:50",
+            "start": "12:00",
+            "weekdays": [
+              2,
+              4
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "08:50",
+            "start": "08:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "09:50",
+            "start": "09:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "10:50",
+            "start": "10:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "11:50",
+            "start": "11:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "13:50",
+            "start": "13:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "14:50",
+            "start": "14:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "16:50",
+            "start": "16:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "17:50",
+            "start": "17:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "10:50",
+            "start": "10:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "11:50",
+            "start": "11:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "13:50",
+            "start": "13:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "14:50",
+            "start": "14:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "15:50",
+            "start": "15:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "16:50",
+            "start": "16:00",
+            "weekdays": [
+              7
+            ]
+          }
+        ],
+        "verifiedOn": "2026-11-28",
+        "entryConditions": [
+          "1일 1회, 1회 50분 이용",
+          "유아·초등 1~3학년은 보호자 동반 · 영유아 방수기저귀",
+          "자유수영 부력기구 사용 및 레인 내 걷기 금지"
+        ],
+        "closedSundayOrdinals": [
+          1,
+          3,
+          5
+        ],
+        "holidayPolicy": "unknown"
+      },
+      "sourceTitle": "용산구문화체육센터 자유수영·이용 FAQ"
+    },
+    {
+      "poolId": "p4e72111742",
+      "schemaVersion": 1,
+      "closedDays": "2026-11-01부터 잠실제1수영장 전체 프로그램 이용 중단. 재개 일정 미확인.",
+      "schedule": {
+        "verifiedOn": "2026-11-28",
+        "validFrom": "2026-11-01",
+        "holidayPolicy": "closed",
+        "closedWeekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "sessions": [],
+        "entryConditions": [
+          "2026-11-01부터 잠실제1수영장 모든 프로그램 이용 중단 · 재개 일정 원문 확인"
+        ]
+      },
+      "sunday": "운영 중단",
+      "verifiedOn": "2026-11-28",
+      "verifiedAt": "2026-11-28T05:49:54.161Z",
+      "updatedAt": "2026-11-28T05:49:54.161Z",
+      "sourceTitle": "서울시 잠실제1수영장 프로그램 이용 중단 안내",
+      "sourceUrls": [
+        "https://stadium-sp.seoul.go.kr/online/s_center/guide.php"
+      ],
+      "sourceUrl": "https://stadium-sp.seoul.go.kr/online/s_center/guide.php",
+      "weekday": "2026-11-01부터 강습·자유수영 등 모든 프로그램 이용 중단",
+      "holiday": "운영 중단",
+      "notes": "페이지에 남아 있는 과거 운영시간 표보다 중단 공지를 우선 적용.",
+      "poolName": "잠실실내수영장",
+      "evidenceIds": [
+        "jamsil_notice"
+      ],
+      "informationType": "service_suspended",
+      "poolAddress": "서울특별시 송파구 올림픽로 25 (잠실동, 종합운동장)",
+      "saturday": "2026-11-01부터 모든 프로그램 이용 중단",
+      "sourceType": "official_operator",
+      "submittedByName": "공식 운영기관 안내"
+    },
+    {
+      "poolId": "p5b008ce61c",
+      "verifiedOn": "2026-11-28",
+      "informationType": "free_swim_sessions",
+      "poolAddress": "경기도 성남시 분당구 판교공원로4길 27",
+      "submittedByName": "공식 안내 확인 (2026-11-28)",
+      "notes": "정규 일일 회차·휴관일은 11월 HWPX와 12월 PDF 대조. 임시 추가회차는 2026-11-26부터 별도 안내 시까지. 월정기 자유수영 저녁반은 일일입장으로 분류하지 않음.",
+      "schedule": {
+        "sessions": [
+          {
+            "access": "daily",
+            "end": "08:50",
+            "restriction": "종료 30분 전 발권 마감",
+            "start": "08:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "14:50",
+            "restriction": "종료 30분 전 발권 마감",
+            "start": "14:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "10:50",
+            "restriction": "임시 추가 회차 · 별도 공지 시 변경 · 종료 30분 전 발권 마감",
+            "start": "10:00",
+            "validFrom": "2026-11-26",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "11:50",
+            "restriction": "임시 추가 회차 · 별도 공지 시 변경 · 종료 30분 전 발권 마감",
+            "start": "11:00",
+            "validFrom": "2026-11-26",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "08:00",
+            "restriction": "동절기 회차 · 종료 30분 전 발권 마감",
+            "start": "06:30",
+            "validFrom": "2026-11-01",
+            "validUntil": "2027-02-28",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "10:30",
+            "restriction": "동절기 회차 · 종료 30분 전 발권 마감",
+            "start": "09:00",
+            "validFrom": "2026-11-01",
+            "validUntil": "2027-02-28",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "12:30",
+            "restriction": "동절기 회차 · 종료 30분 전 발권 마감",
+            "start": "11:00",
+            "validFrom": "2026-11-01",
+            "validUntil": "2027-02-28",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "15:00",
+            "restriction": "동절기 회차 · 종료 30분 전 발권 마감",
+            "start": "13:30",
+            "validFrom": "2026-11-01",
+            "validUntil": "2027-02-28",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "17:00",
+            "restriction": "동절기 회차 · 종료 30분 전 발권 마감",
+            "start": "15:30",
+            "validFrom": "2026-11-01",
+            "validUntil": "2027-02-28",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "10:30",
+            "restriction": "종료 30분 전 발권 마감",
+            "start": "09:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "12:30",
+            "restriction": "종료 30분 전 발권 마감",
+            "start": "11:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "15:00",
+            "restriction": "종료 30분 전 발권 마감",
+            "start": "13:30",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "17:00",
+            "restriction": "종료 30분 전 발권 마감",
+            "start": "15:30",
+            "weekdays": [
+              7
+            ]
+          }
+        ],
+        "closedSundayOrdinals": [
+          1,
+          3
+        ],
+        "verifiedOn": "2026-11-28",
+        "holidayPolicy": "closed",
+        "entryConditions": [
+          "일일권: 회차 시작 20분 전부터 종료 30분 전까지 발권",
+          "정원 마감 시 입장 불가"
+        ]
+      },
+      "sourceUrls": [
+        "https://www.snyouth.or.kr/File/Download/14792b7ec0610471c984a23d8c069ac2",
+        "https://www.snyouth.or.kr/fmcs/289?action=read&action-value=3e4830c9ead1ccb60a55cc8cd6eedebb&document_category_srl=6&page_size=20&search_field=ALL",
+        "https://www.snyouth.or.kr/File/Download/049e25a0776f3bf8814a877d6a957f59"
+      ],
+      "verifiedAt": "2026-11-27T15:27:09Z",
+      "closedDays": "매월 첫째·셋째 일요일 및 법정공휴일. 일일권은 회차 시작 20분 전부터 종료 30분 전까지 발권, 정원 마감 시 입장 불가.",
+      "sourceTitle": "판교유스센터 11월 운영안내·11월26일 임시 자유수영 공지·12월 운영안내 교차확인",
+      "poolName": "분당판교청소년수련관 수영장",
+      "sourceType": "official_operator",
+      "sourceUrl": "https://www.snyouth.or.kr/File/Download/14792b7ec0610471c984a23d8c069ac2",
+      "updatedAt": "2026-11-27T15:27:09Z",
+      "saturday": "동절기(11~2월) 일일 자유수영 06:30~08:00 / 09:00~10:30 / 11:00~12:30 / 13:30~15:00 / 15:30~17:00 (하절기 회차 별도)",
+      "weekday": "일일 자유수영 08:00~08:50 / 14:00~14:50. 임시 추가 10:00~10:50 / 11:00~11:50 (2026-11-26부터 별도 안내 시까지).",
+      "schemaVersion": 1,
+      "sunday": "첫째·셋째 일요일 휴관. 그 외 일요일 자유수영 09:00~10:30 / 11:00~12:30 / 13:30~15:00 / 15:30~17:00",
+      "holiday": "휴관"
+    },
+    {
+      "poolId": "p6a31d67a07",
+      "sourceType": "official_operator",
+      "updatedAt": "2026-11-27T15:40:02Z",
+      "weekday": "일일 자유수영 08:00~08:50 / 12:00~12:50 / 18:00~18:50 (부별 정원 초과 시 입장 제한)",
+      "holiday": "법정공휴일 휴관",
+      "sourceUrl": "https://www.suwonudc.co.kr/suwonsc3/PageContent.do?menuNo=020000&subMenuNo=020200&thirdMenuNo=020201",
+      "poolName": "광교웰빙국민체육센터",
+      "poolAddress": "경기도 수원시 영통구 웰빙타운로 71, 광교웰빙국민체육센터 (이의동)",
+      "saturday": "일일 자유수영 09:00~10:50 / 12:00~13:50 / 15:00~16:50",
+      "schemaVersion": 1,
+      "verifiedAt": "2026-11-27T15:40:02Z",
+      "sourceUrls": [
+        "https://www.suwonudc.co.kr/suwonsc3/PageContent.do?menuNo=020000&subMenuNo=020200&thirdMenuNo=020201"
+      ],
+      "schedule": {
+        "closedSundayOrdinals": [
+          2,
+          4
+        ],
+        "verifiedOn": "2026-11-28",
+        "holidayPolicy": "closed",
+        "sessions": [
+          {
+            "access": "daily",
+            "end": "08:50",
+            "start": "08:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "12:50",
+            "start": "12:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "18:50",
+            "start": "18:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "10:50",
+            "start": "09:00",
+            "weekdays": [
+              6,
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "13:50",
+            "start": "12:00",
+            "weekdays": [
+              6,
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "16:50",
+            "start": "15:00",
+            "weekdays": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "sunday": "둘째·넷째 일요일 휴관. 운영하는 일요일 자유수영 09:00~10:50 / 12:00~13:50 / 15:00~16:50",
+      "verifiedOn": "2026-11-28",
+      "submittedByName": "공식 안내 확인 (2026-11-28)",
+      "sourceTitle": "수원도시공사 광교웰빙국민체육센터 수영장 이용안내",
+      "closedDays": "매월 둘째·넷째 일요일 및 법정공휴일.",
+      "informationType": "free_swim_sessions"
+    },
+    {
+      "poolId": "p7bb39e698c",
+      "poolAddress": "서울특별시 강북구 삼각산로 85",
+      "schedule": {
+        "closedSundayOrdinals": [
+          2,
+          4
+        ],
+        "verifiedOn": "2026-11-28",
+        "entryConditions": [
+          "탈의실은 20분 전부터, 수영장은 정시에 입장",
+          "정원 초과 시 입장 제한 · 개인 수영 보조물품 사용 금지",
+          "36개월 이하 방수기저귀 필수 · 연령 확인 서류 지참"
+        ],
+        "sessions": [
+          {
+            "access": "daily",
+            "end": "18:50",
+            "start": "18:00",
+            "weekdays": [
+              1,
+              3,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "18:50",
+            "restriction": "아쿠아로빅 병행 · 성인풀 2레인·청소년풀 4레인",
+            "start": "18:00",
+            "weekdays": [
+              2,
+              4
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "07:50",
+            "start": "06:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "11:50",
+            "start": "10:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "17:50",
+            "start": "16:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "11:50",
+            "start": "09:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "14:50",
+            "start": "13:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "17:50",
+            "start": "16:00",
+            "weekdays": [
+              7
+            ]
+          }
+        ],
+        "holidayPolicy": "closed"
+      },
+      "evidenceIds": [
+        "gangbuk_program",
+        "gangbuk_use",
+        "gangbuk_info"
+      ],
+      "submittedByName": "공식 운영기관 안내",
+      "weekday": "일일 자유수영 18:00~18:50. 화·목은 아쿠아로빅 강습으로 성인풀 2레인·청소년풀 4레인 이용.",
+      "informationType": "free_swim_sessions",
+      "holiday": "법정 국·공휴일 휴관",
+      "sourceType": "official_operator",
+      "updatedAt": "2026-11-28T05:49:55.292Z",
+      "notes": "평일 조기·야간 월정기 자유수영과 일일입장 18시를 구분. 서울시 과거 시설 요약의 일요일 전체 휴관 대신 현 운영기관 안내 적용.",
+      "sourceUrl": "https://www.gbcmc.or.kr/fmcs/66",
+      "sourceTitle": "강북문화예술회관 일일자유수영·이용 안내",
+      "poolName": "강북문화예술회관수영장",
+      "closedDays": "매월 둘째·넷째 일요일 및 법정 국·공휴일 휴관",
+      "schemaVersion": 1,
+      "verifiedOn": "2026-11-28",
+      "saturday": "06:00~07:50 / 10:00~11:50 / 16:00~17:50",
+      "sourceUrls": [
+        "https://www.gbcmc.or.kr/fmcs/66",
+        "https://www.gbcmc.or.kr/fmcs/26",
+        "https://www.gbcmc.or.kr/fmcs/25"
+      ],
+      "verifiedAt": "2026-11-28T05:49:55.292Z",
+      "sunday": "09:00~11:50 / 13:00~14:50 / 16:00~17:50 (둘째·넷째 일요일 제외)"
+    },
+    {
+      "poolId": "p7cd7927b27",
+      "updatedAt": "2026-11-28T05:49:49.309Z",
+      "weekday": "일일 자유수영 16:00~16:50 / 17:00~17:50 / 18:00~18:50. 매월 마지막 금요일 18시 제외. 화·목 13시는 수중걷기만 가능(수영 불가).",
+      "closedDays": "법정공휴일·노동절. 매월 마지막 금요일 18시 자유수영은 환경정비로 미운영.",
+      "holiday": "법정공휴일·노동절 휴관",
+      "sourceUrl": "https://www.ycs.or.kr/fmcs/19",
+      "poolAddress": "서울특별시 양천구 목동동로 87",
+      "evidenceIds": [
+        "yangcheon_program",
+        "yangcheon_info",
+        "yangcheon_location"
+      ],
+      "poolName": "양천구민체육센터수영장",
+      "sunday": "일요일 일일 자유수영 회차 미확인",
+      "verifiedOn": "2026-11-28",
+      "informationType": "free_swim_sessions",
+      "submittedByName": "공식 운영기관 안내",
+      "saturday": "일일 자유수영 17:00~17:50 / 18:00~18:50. 13시는 성인 수중걷기 전용(수영 불가).",
+      "sourceUrls": [
+        "https://www.ycs.or.kr/fmcs/19",
+        "https://www.ycs.or.kr/fmcs/18",
+        "https://www.ycs.or.kr/fmcs/17"
+      ],
+      "schemaVersion": 1,
+      "verifiedAt": "2026-11-28T05:49:49.309Z",
+      "notes": "수중걷기 시간을 수영 회차에 포함하지 않음. 마지막 금요일 예외는 확인일 이후 30일 범위에 맞춰 금요일 18시 세션을 12/24까지만 유효하게 제한.",
+      "sourceTitle": "양천구민체육센터 일일 자유수영·이용 안내",
+      "schedule": {
+        "verifiedOn": "2026-11-28",
+        "sessions": [
+          {
+            "access": "daily",
+            "end": "16:50",
+            "restriction": "발권 15:40~16:10 · 정원 45명",
+            "start": "16:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "17:50",
+            "restriction": "발권 16:40~17:00 · 정원 45명",
+            "start": "17:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "18:50",
+            "restriction": "발권 17:40~18:10 · 정원 60명",
+            "start": "18:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "18:50",
+            "restriction": "마지막 금요일 제외 · 발권 17:40~18:10",
+            "start": "18:00",
+            "validFrom": "2026-11-28",
+            "validUntil": "2026-12-24",
+            "weekdays": [
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "17:50",
+            "restriction": "발권 16:30~17:10 · 정원 100명",
+            "start": "17:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "18:50",
+            "restriction": "발권 17:30~18:10 · 정원 100명",
+            "start": "18:00",
+            "weekdays": [
+              6
+            ]
+          }
+        ],
+        "entryConditions": [
+          "미취학 아동 보호자 동반 · 36개월 미만 방수기저귀 필수",
+          "일일권 선착순 1인 1매 · 연속 발권 제한 가능",
+          "13시 수중걷기는 성인만 가능하며 수영은 불가",
+          "토요일 17·18시 1개 레인은 오리발 전용"
+        ],
+        "holidayPolicy": "closed",
+        "validUntil": "2026-12-28"
+      },
+      "sourceType": "official_operator"
+    },
+    {
+      "poolId": "p861b0ba741",
+      "sourceType": "official_operator",
+      "weekday": "일일 자유수영 15:00~15:50 (성인 대상, 정원 45명)",
+      "updatedAt": "2026-11-28T05:50:00.615Z",
+      "holiday": "일요일·법정공휴일 휴관",
+      "sourceUrl": "https://sports.happysd.or.kr/fmcs/102",
+      "poolName": "마장국민체육센터수영장",
+      "informationType": "free_swim_sessions",
+      "submittedByName": "공식 운영기관 안내",
+      "sourceTitle": "마장국민체육센터 평일·토요일 일일입장 안내",
+      "saturday": "15:00~15:50 / 16:00~16:50 / 17:00~17:50 / 18:00~18:50",
+      "schemaVersion": 1,
+      "verifiedAt": "2026-11-28T05:50:00.615Z",
+      "schedule": {
+        "verifiedOn": "2026-11-28",
+        "sessions": [
+          {
+            "access": "daily",
+            "end": "15:50",
+            "restriction": "성인만 이용 · 정원 45명 · 유아풀 제한 가능",
+            "start": "15:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "15:50",
+            "restriction": "만 2세 이상 · 정원 75명",
+            "start": "15:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "16:50",
+            "restriction": "만 2세 이상 · 정원 75명",
+            "start": "16:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "18:50",
+            "restriction": "만 2세 이상 · 정원 75명",
+            "start": "18:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "17:50",
+            "restriction": "만 2세 이상 · 정원 60명",
+            "start": "17:00",
+            "weekdays": [
+              6
+            ]
+          }
+        ],
+        "closedWeekdays": [
+          7
+        ],
+        "holidayPolicy": "closed",
+        "entryConditions": [
+          "평일 자유수영은 성인 대상",
+          "토요일은 만 2세 이상 입장 가능 · 유아 보호자 동반",
+          "오리발·스노클·킥보드 등 모든 장비 사용 불가"
+        ]
+      },
+      "sourceUrls": [
+        "https://sports.happysd.or.kr/fmcs/102",
+        "https://sports.happysd.or.kr/fmcs/87",
+        "https://sports.happysd.or.kr/fmcs/199"
+      ],
+      "facilityHours": {
+        "weekday": "시설 운영 06:00~22:00 (자유수영 회차는 별도 확인)",
+        "sunday": "휴관",
+        "holiday": "휴관",
+        "saturday": "시설 운영 06:00~19:00 (자유수영 회차는 별도 확인)"
+      },
+      "notes": "평일 성인 전용과 토요일 만 2세 이상 이용 조건 구분. 기존 시설 전체시간은 facilityHours에 보존.",
+      "verifiedOn": "2026-11-28",
+      "evidenceIds": [
+        "majung_daily"
+      ],
+      "poolAddress": "서울특별시 성동구 마조로11길 6",
+      "sunday": "휴관",
+      "closedDays": "매주 일요일 및 법정공휴일 휴관"
+    },
+    {
+      "poolId": "p91e7b01893",
+      "verifiedOn": "2026-11-28",
+      "informationType": "monthly_and_daily_free_swim_partial",
+      "notes": "평일은 월정기 등록 프로그램의 대표 회차만 기재. 토요일 일일입장과 혼동하지 않도록 명시.",
+      "schedule": {
+        "verifiedOn": "2026-11-28",
+        "holidayPolicy": "closed",
+        "closedWeekdays": [
+          7
+        ],
+        "sessions": [
+          {
+            "access": "monthly",
+            "end": "08:50",
+            "restriction": "사전 추첨·등록, 대표 회차",
+            "start": "08:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "monthly",
+            "end": "14:50",
+            "restriction": "사전 추첨·등록, 대표 회차",
+            "start": "14:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "monthly",
+            "end": "18:50",
+            "restriction": "사전 추첨·등록, 대표 회차",
+            "start": "18:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "11:50",
+            "restriction": "선착순 · 15:00 이후 발권 불가",
+            "start": "09:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "15:50",
+            "restriction": "선착순 · 15:00 이후 발권 불가",
+            "start": "13:00",
+            "weekdays": [
+              6
+            ]
+          }
+        ]
+      },
+      "sourceUrls": [
+        "https://www.insiseol.or.kr/sport/songnim/program/swim.jsp"
+      ],
+      "verifiedAt": "2026-11-27T15:40:02Z",
+      "submittedByName": "공식 안내 확인 (2026-11-28)",
+      "closedDays": "일요일 및 법정공휴일. 토요일 12:00~13:00 수중·탈의실 청소로 이용 불가.",
+      "schemaVersion": 1,
+      "sourceTitle": "인천시설공단 송림체육관 수영 프로그램·토요일 일일입장 안내",
+      "sunday": "정기휴관",
+      "weekday": "월정기 자유수영(사전 추첨·등록) 08:00~08:50 / 14:00~14:50 / 18:00~18:50 등. 지정 회차만 이용하며 평일 일일입장 여부는 별도 확인.",
+      "holiday": "법정공휴일 휴관",
+      "poolName": "송림체육관수영장",
+      "sourceType": "official_operator",
+      "sourceUrl": "https://www.insiseol.or.kr/sport/songnim/program/swim.jsp",
+      "updatedAt": "2026-11-27T15:40:02Z",
+      "poolAddress": "인천광역시 동구 염전로 30 송림체육관",
+      "saturday": "일일 자유수영 09:00~11:50 / 13:00~15:50 (각 부 선착순, 15:00 이후 발권·입장 불가)"
+    },
+    {
+      "poolId": "p957ad14629",
+      "sourceType": "official_operator",
+      "sourceTitle": "한국체육산업개발 올림픽수영장 일일입장 안내",
+      "holiday": "공휴일 09:00~12:50 / 14:00~17:50 (별도 휴관 공지 확인)",
+      "informationType": "free_swim_sessions",
+      "sunday": "일일 자유수영 09:00~12:50 / 14:00~17:50 (둘째 일요일 정기휴관)",
+      "weekday": "일일 자유수영 13:00~13:50 / 18:00~18:50 / 19:00~19:50 / 21:00~21:50",
+      "submittedByName": "공식 운영기관 안내",
+      "poolName": "올림픽수영장",
+      "updatedAt": "2026-11-28T05:49:53.032Z",
+      "notes": "월 자유수영의 더 많은 회차와 일일입장 회차를 구분. 공식 일일입장 페이지의 미취학·신장 제한과 보호자 동반 예외를 함께 반영.",
+      "sourceUrl": "https://www.ksponco.or.kr/sports/menu.es?mid=a50204000000",
+      "saturday": "일일 자유수영 09:00~12:50 / 14:00~17:50",
+      "schemaVersion": 1,
+      "poolAddress": "서울특별시 송파구 올림픽로 424 올림픽수영장",
+      "schedule": {
+        "verifiedOn": "2026-11-28",
+        "holidayPolicy": "sessions",
+        "entryConditions": [
+          "초등학생 이상 · 미취학 아동 일일입장 불가",
+          "취학 어린이 중 신장 140cm 미만은 보호자 동반 시 가능",
+          "2026년 안내 기준 2019년생 이상 어린이 입장 제한 문구 있음 · 경계 연령은 운영기관 확인",
+          "현장 발권 · 레인당 30명 정원 제한 · 주차 지원 없음"
+        ],
+        "sessions": [
+          {
+            "access": "daily",
+            "end": "13:50",
+            "restriction": "발권 12:30~13:10 · 방학특강 시 임시 중단 가능",
+            "start": "13:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "18:50",
+            "restriction": "발권 17:30~18:10",
+            "start": "18:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "19:50",
+            "restriction": "발권 18:30~19:10",
+            "start": "19:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "21:50",
+            "restriction": "발권 20:30~21:10",
+            "start": "21:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "12:50",
+            "restriction": "발권 08:30~12:10",
+            "start": "09:00",
+            "weekdays": [
+              6,
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "17:50",
+            "restriction": "발권 13:30~17:10",
+            "start": "14:00",
+            "weekdays": [
+              6,
+              7
+            ]
+          }
+        ],
+        "holidaySessions": [
+          {
+            "access": "daily",
+            "end": "12:50",
+            "restriction": "발권 08:30~12:10",
+            "start": "09:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "17:50",
+            "restriction": "발권 13:30~17:10",
+            "start": "14:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        "closedSundayOrdinals": [
+          2
+        ]
+      },
+      "verifiedAt": "2026-11-28T05:49:53.032Z",
+      "sourceUrls": [
+        "https://www.ksponco.or.kr/sports/menu.es?mid=a50204000000"
+      ],
+      "verifiedOn": "2026-11-28",
+      "evidenceIds": [
+        "olympic_daily"
+      ],
+      "closedDays": "매월 둘째 일요일 정기휴관"
+    },
+    {
+      "poolId": "p96ba3411ed",
+      "saturday": "일일 자유수영 13:00~14:50 / 15:00~16:50",
+      "sourceUrl": "https://sports.idongjak.or.kr/home/35",
+      "updatedAt": "2026-11-27T15:27:09Z",
+      "poolName": "흑석체육센터",
+      "sourceTitle": "동작구시설관리공단 흑석체육센터 이용안내·위치",
+      "sourceType": "official_operator",
+      "closedDays": "법정공휴일 및 일요일 (매월 네 번째 일요일만 운영).",
+      "schemaVersion": 1,
+      "informationType": "free_swim_sessions",
+      "verifiedOn": "2026-11-28",
+      "sourceUrls": [
+        "https://sports.idongjak.or.kr/home/35",
+        "https://sports.idongjak.or.kr/home/38"
+      ],
+      "submittedByName": "공식 안내 확인 (2026-11-28)",
+      "verifiedAt": "2026-11-27T15:27:09Z",
+      "weekday": "일일 자유수영 월~금 13:00~13:50, 금요일 추가 19:00~21:50",
+      "schedule": {
+        "closedSundayOrdinals": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "holidayPolicy": "closed",
+        "sessions": [
+          {
+            "access": "daily",
+            "end": "13:50",
+            "start": "13:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "21:50",
+            "start": "19:00",
+            "weekdays": [
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "14:50",
+            "start": "13:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "16:50",
+            "start": "15:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "10:50",
+            "start": "09:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "12:50",
+            "start": "11:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "14:50",
+            "start": "13:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "16:50",
+            "start": "15:00",
+            "weekdays": [
+              7
+            ]
+          }
+        ],
+        "verifiedOn": "2026-11-28"
+      },
+      "sunday": "매월 네 번째 일요일만 자유수영 09:00~10:50 / 11:00~12:50 / 13:00~14:50 / 15:00~16:50",
+      "poolAddress": "흑석동 116-1",
+      "holiday": "휴관"
+    },
+    {
+      "poolId": "pa1c509f304",
+      "submittedByName": "공식 운영기관 안내",
+      "holiday": "법정공휴일·대체공휴일 휴관",
+      "updatedAt": "2026-11-28T05:49:45.230Z",
+      "verifiedOn": "2026-11-28",
+      "sunday": "11월 상시 FAQ: 15:00~15:50 / 16:00~16:50. 12월부터 09:30~11:20 / 12:00~13:50 / 14:30~16:20",
+      "schedule": {
+        "holidayPolicy": "closed",
+        "verifiedOn": "2026-11-28",
+        "sessions": [
+          {
+            "access": "daily",
+            "end": "15:50",
+            "restriction": "상시 FAQ 기준 · 정원 마감 시 입장 불가",
+            "start": "15:00",
+            "validUntil": "2026-11-30",
+            "weekdays": [
+              6,
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "16:50",
+            "restriction": "상시 FAQ 기준 · 정원 마감 시 입장 불가",
+            "start": "16:00",
+            "validUntil": "2026-11-30",
+            "weekdays": [
+              6,
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "16:50",
+            "restriction": "12월 시간표 · 정원 110명",
+            "start": "15:00",
+            "validFrom": "2026-12-01",
+            "validUntil": "2026-12-31",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "11:20",
+            "restriction": "12월 시간표 · 각 회차 정원 110명",
+            "start": "09:30",
+            "validFrom": "2026-12-01",
+            "validUntil": "2026-12-31",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "13:50",
+            "restriction": "12월 시간표 · 각 회차 정원 110명",
+            "start": "12:00",
+            "validFrom": "2026-12-01",
+            "validUntil": "2026-12-31",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "16:20",
+            "restriction": "12월 시간표 · 각 회차 정원 110명",
+            "start": "14:30",
+            "validFrom": "2026-12-01",
+            "validUntil": "2026-12-31",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "monthly",
+            "end": "18:50",
+            "start": "18:00",
+            "validFrom": "2026-12-01",
+            "validUntil": "2026-12-31",
+            "weekdays": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "entryConditions": [
+          "신규 일일입장: 운영기관 홈페이지에서 회원가입 후 접수",
+          "36개월 이상~미취학 아동은 보호자 동반",
+          "발권은 회차 시작 30분 전부터 · 정원 마감 시 입장 불가"
+        ]
+      },
+      "weekday": "평일 일일 자유수영 미운영. 12월 월정기 자유수영 월·수·금 18:00~18:50 (등록 필요)",
+      "sourceUrl": "https://www.ijongno.co.kr/www/136?action=read&action-value=f5db75a17b52cd52637a9afd1a02ce73",
+      "informationType": "free_swim_sessions",
+      "verifiedAt": "2026-11-28T05:49:45.230Z",
+      "sourceUrls": [
+        "https://www.ijongno.co.kr/www/136?action=read&action-value=f5db75a17b52cd52637a9afd1a02ce73",
+        "https://www.ijongno.co.kr/File/Download/a9823fc25bb90fc60b1dcff0d84a36ed?read",
+        "https://www.ijongno.co.kr/File/Download/7b9ad7d1acb581501ed19deeeed21d50?read",
+        "https://www.ijongno.co.kr/www/128?document_category_srl=3",
+        "https://www.ijongno.co.kr/fmcs/22",
+        "https://www.ijongno.co.kr/fmcs/27"
+      ],
+      "closedDays": "신정, 설·추석 연휴, 법정공휴일 및 대체공휴일 휴관 (12/25 포함)",
+      "sourceTitle": "종로 올림픽기념국민생활관 2026년 12월 프로그램·일일입장 안내",
+      "poolName": "올림픽기념국민생활관수영장",
+      "sourceType": "official_operator",
+      "notes": "12월 일요일 회차와 평일 월정기 요일은 최신 전단을 우선 적용. 신규 일일 자유수영 이용자는 온라인 회원가입 후 접수.",
+      "poolAddress": "서울특별시 종로구 성균관로 91",
+      "schemaVersion": 1,
+      "evidenceIds": [
+        "jongno_olympic_december",
+        "jongno_olympic_swim_december",
+        "jongno_olympic_daily_image",
+        "jongno_olympic_faq",
+        "jongno_olympic_access",
+        "jongno_olympic_location"
+      ],
+      "saturday": "11월 상시 FAQ: 15:00~15:50 / 16:00~16:50. 12월 안내: 15:00~16:50"
+    },
+    {
+      "poolId": "pa54e0fee0f",
+      "poolName": "시립동대문청소년센터수영장",
+      "poolAddress": "서울특별시 동대문구 제기로33길 25",
+      "evidenceIds": [
+        "ddm_swim",
+        "ddm_morning_notice",
+        "ddm_morning_image"
+      ],
+      "sourceType": "official_operator",
+      "saturday": "주말 일일 자유수영 회차 별도 확인",
+      "sourceUrl": "https://www.ddmy.or.kr/bbs/content.php?co_id=class",
+      "updatedAt": "2026-11-28T05:49:57.736Z",
+      "notes": "7/14 공지는 7/21부터 화·목 09:00~11:50 재개이나 상시 강좌 안내는 임시휴강 표기. 충돌하는 화목 회차와 삭제된 야간 공지를 임의 확정하지 않음.",
+      "verifiedOn": "2026-11-28",
+      "sourceTitle": "시립동대문청소년센터 자유수영 안내·화목 변경공지 대조",
+      "sunday": "주말 일일 자유수영 회차 별도 확인",
+      "sourceUrls": [
+        "https://www.ddmy.or.kr/bbs/content.php?co_id=class",
+        "https://www.ddmy.or.kr/bbs/board.php?bo_table=notice&wr_id=1030",
+        "https://www.ddmy.or.kr/data/editor/2607/thumb-4eaac10a4012ba8d497e19de034e9944_1784017221_9195_835x1181.jpg"
+      ],
+      "schedule": {
+        "verifiedOn": "2026-11-28",
+        "holidayPolicy": "closed",
+        "sessions": [
+          {
+            "access": "daily",
+            "end": "11:50",
+            "restriction": "초등학생 보호자 동반",
+            "start": "11:00",
+            "weekdays": [
+              1,
+              3,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "12:50",
+            "restriction": "초등학생 보호자 동반",
+            "start": "12:00",
+            "weekdays": [
+              1,
+              3,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "18:50",
+            "restriction": "초등학생 보호자 동반",
+            "start": "18:00",
+            "weekdays": [
+              1,
+              3,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "19:50",
+            "restriction": "초등학생 입장 불가",
+            "start": "19:00",
+            "weekdays": [
+              1,
+              3,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "20:50",
+            "restriction": "초등학생 입장 불가",
+            "start": "20:00",
+            "weekdays": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "entryConditions": [
+          "1회 50분 이용 · 초등학생 보호자 동반",
+          "월·수·금 19시·20시 회차 초등학생 입장 불가",
+          "화·목은 원문 안내가 상이하므로 방문 전 센터 확인"
+        ]
+      },
+      "verifiedAt": "2026-11-28T05:49:57.736Z",
+      "submittedByName": "공식 운영기관 안내",
+      "closedDays": "법정공휴일 및 지정 휴관일. 화·목 회차는 홈페이지와 변경 공지의 내용이 상이해 확정하지 않음.",
+      "holiday": "법정공휴일 및 센터 지정 휴관일 제외 운영",
+      "weekday": "월·수·금 11:00~11:50 / 12:00~12:50 / 18:00~18:50 / 19:00~19:50 / 20:00~20:50. 화·목은 임시휴강 표기와 재개 공지가 달라 확인 필요.",
+      "informationType": "free_swim_sessions",
+      "schemaVersion": 1
+    },
+    {
+      "poolId": "pa599f992bf",
+      "poolAddress": "서울특별시 성동구 왕십리로 89",
+      "sourceType": "official_operator",
+      "saturday": "일일 자유수영 17:00~18:30 (정원 80명)",
+      "sunday": "정기휴관",
+      "submittedByName": "공식 운영기관 안내",
+      "updatedAt": "2026-11-28T05:49:59.006Z",
+      "evidenceIds": [
+        "seongdong_daily"
+      ],
+      "sourceUrl": "https://sports.happysd.or.kr/fmcs/18",
+      "informationType": "free_swim_sessions",
+      "poolName": "성동구민종합체육센터수영장",
+      "facilityHours": {
+        "holiday": "휴관",
+        "saturday": "시설 운영 06:00~19:00 (자유수영 회차는 별도 확인)",
+        "weekday": "시설 운영 06:00~22:00 (자유수영 회차는 별도 확인)",
+        "sunday": "휴관"
+      },
+      "notes": "기존 시설 운영시간에 토요일 일일 자유수영 회차를 추가 확인. 시설 전체시간은 facilityHours에 보존.",
+      "sourceTitle": "성동구민종합체육센터 일일입장 안내",
+      "verifiedAt": "2026-11-28T05:49:59.006Z",
+      "sourceUrls": [
+        "https://sports.happysd.or.kr/fmcs/18",
+        "https://sports.happysd.or.kr/fmcs/3",
+        "https://sports.happysd.or.kr/fmcs/199"
+      ],
+      "verifiedOn": "2026-11-28",
+      "schemaVersion": 1,
+      "holiday": "법정공휴일 휴관",
+      "weekday": "평일 시설 운영시간과 별개로 일일 자유수영 회차는 미확인",
+      "closedDays": "매주 일요일 및 법정공휴일 휴관",
+      "schedule": {
+        "verifiedOn": "2026-11-28",
+        "closedWeekdays": [
+          7
+        ],
+        "sessions": [
+          {
+            "access": "daily",
+            "end": "18:30",
+            "restriction": "정원 80명",
+            "start": "17:00",
+            "weekdays": [
+              6
+            ]
+          }
+        ],
+        "entryConditions": [
+          "유아는 보호자 동반",
+          "48개월 이하 영유아는 유아풀만 이용 · 방수기저귀 필수",
+          "오리발·킥보드·스노클 장비 사용 불가"
+        ],
+        "holidayPolicy": "closed"
+      }
+    },
+    {
+      "poolId": "pa7a9acd908",
+      "poolAddress": "서울특별시 은평구 진관1로 40",
+      "schemaVersion": 1,
+      "saturday": "06:10~07:00 / 07:00~07:50 / 09:00~09:50 / 10:00~10:50 / 13:00~13:50 / 14:00~14:50 / 15:00~15:50 / 16:00~16:50 / 17:00~17:50",
+      "notes": "상시 프로그램 안내와 2026년 12월 전단 6쪽을 대조. 오래된 둘째 일요일 안내를 사용하지 않음.",
+      "evidenceIds": [
+        "eunpyeong_program",
+        "eunpyeong_december",
+        "eunpyeong_location"
+      ],
+      "weekday": "일일 자유수영 월~금 08:00~08:50 / 18:00~18:50, 화·목 추가 19:00~19:50",
+      "poolName": "은평구민체육센터수영장",
+      "informationType": "free_swim_sessions",
+      "holiday": "공휴일 운영 여부는 월별 공지 확인",
+      "sourceType": "official_operator",
+      "submittedByName": "공식 운영기관 안내",
+      "sourceTitle": "은평구민체육센터 자유수영 및 2026년 12월 공식 전단",
+      "closedDays": "자유수영: 첫째·둘째·셋째·다섯째 일요일 미운영. 넷째 일요일만 개방.",
+      "sunday": "매월 넷째 일요일만 10:00~10:50 / 11:00~11:50 / 13:00~13:50 / 14:00~14:50 / 15:00~15:50 / 16:00~16:50",
+      "sourceUrls": [
+        "https://www.efmc.or.kr/fmcs/221",
+        "https://www.efmc.or.kr/File/6916fc1151c107521cb320495ba98cb2",
+        "https://www.efmc.or.kr/fmcs/850"
+      ],
+      "verifiedAt": "2026-11-28T05:49:47.746Z",
+      "updatedAt": "2026-11-28T05:49:47.746Z",
+      "verifiedOn": "2026-11-28",
+      "schedule": {
+        "sessions": [
+          {
+            "access": "daily",
+            "end": "08:50",
+            "restriction": "회차별 정원 20명",
+            "start": "08:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "18:50",
+            "restriction": "회차별 정원 20명",
+            "start": "18:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "19:50",
+            "restriction": "정원 30명",
+            "start": "19:00",
+            "weekdays": [
+              2,
+              4
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "07:00",
+            "restriction": "회차별 정원 80명",
+            "start": "06:10",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "07:50",
+            "restriction": "회차별 정원 80명",
+            "start": "07:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "09:50",
+            "restriction": "회차별 정원 80명",
+            "start": "09:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "10:50",
+            "restriction": "회차별 정원 80명",
+            "start": "10:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "13:50",
+            "restriction": "회차별 정원 80명",
+            "start": "13:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "14:50",
+            "restriction": "회차별 정원 80명",
+            "start": "14:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "15:50",
+            "restriction": "회차별 정원 80명",
+            "start": "15:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "16:50",
+            "restriction": "회차별 정원 80명",
+            "start": "16:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "17:50",
+            "restriction": "회차별 정원 80명",
+            "start": "17:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "10:50",
+            "restriction": "넷째 일요일만 운영",
+            "start": "10:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "11:50",
+            "restriction": "넷째 일요일만 운영",
+            "start": "11:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "13:50",
+            "restriction": "넷째 일요일만 운영",
+            "start": "13:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "14:50",
+            "restriction": "넷째 일요일만 운영",
+            "start": "14:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "15:50",
+            "restriction": "넷째 일요일만 운영",
+            "start": "15:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "16:50",
+            "restriction": "넷째 일요일만 운영",
+            "start": "16:00",
+            "weekdays": [
+              7
+            ]
+          }
+        ],
+        "entryConditions": [
+          "토요일 08시·11시·12시 자유수영 미운영",
+          "일요일 12시 자유수영 미운영 · 월별 휴관 공지 확인"
+        ],
+        "verifiedOn": "2026-11-28",
+        "closedSundayOrdinals": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "holidayPolicy": "unknown"
+      },
+      "sourceUrl": "https://www.efmc.or.kr/fmcs/221"
+    },
+    {
+      "poolId": "pb5293017e0",
+      "sourceTitle": "부천도시공사 소사국민체육센터 수영장 프로그램·회원이용안내",
+      "sourceType": "official_operator",
+      "sunday": "둘째·넷째 일요일 운영 시 자유수영 09:00~09:50 / 10:00~10:50 / 12:00~12:50 / 13:00~13:50 / 15:00~15:50 / 16:00~16:50 (특별휴관 공지 우선)",
+      "schedule": {
+        "verifiedOn": "2026-11-28",
+        "closedHolidayTags": [
+          "new_year",
+          "seollal",
+          "chuseok",
+          "election",
+          "substitute"
+        ],
+        "entryConditions": [
+          "만 48개월 미만 또는 신장 110cm 미만 입장 불가",
+          "만 4세~만 7세 미만 보호자 동반"
+        ],
+        "sessions": [
+          {
+            "access": "daily",
+            "end": "08:50",
+            "start": "08:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "12:50",
+            "start": "12:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "13:50",
+            "start": "13:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "18:50",
+            "start": "18:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "21:50",
+            "start": "21:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "06:50",
+            "start": "06:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "07:50",
+            "start": "07:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "09:50",
+            "start": "09:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "10:50",
+            "start": "10:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "12:50",
+            "start": "12:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "13:50",
+            "start": "13:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "15:50",
+            "start": "15:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "16:50",
+            "start": "16:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "09:50",
+            "start": "09:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "10:50",
+            "start": "10:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "12:50",
+            "start": "12:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "13:50",
+            "start": "13:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "15:50",
+            "start": "15:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "16:50",
+            "start": "16:00",
+            "weekdays": [
+              7
+            ]
+          }
+        ],
+        "closedSundayOrdinals": [
+          1,
+          3,
+          5
+        ],
+        "holidayPolicy": "unknown"
+      },
+      "notes": "공휴일 규정이 혼재하여 공휴일 운영을 확정하지 않음. 50분 회차를 연속 이용시간으로 합치지 않음.",
+      "sourceUrl": "https://www.best.or.kr/fmcs/228",
+      "updatedAt": "2026-11-27T15:40:02Z",
+      "informationType": "free_swim_sessions",
+      "submittedByName": "공식 안내 확인 (2026-11-28)",
+      "verifiedOn": "2026-11-28",
+      "poolName": "소사국민체육센터수영장",
+      "poolAddress": "경기도 부천시 소사구 소사로 108",
+      "schemaVersion": 1,
+      "sourceUrls": [
+        "https://www.best.or.kr/fmcs/228",
+        "https://www.best.or.kr/fmcs/225"
+      ],
+      "verifiedAt": "2026-11-27T15:40:02Z",
+      "weekday": "자유수영 08:00~08:50 / 12:00~12:50 / 13:00~13:50 / 18:00~18:50 / 21:00~21:50",
+      "closedDays": "매월 첫째·셋째·다섯째 일요일, 신정·설날·추석 등 명절, 선거일, 법정휴일·임시·대체공휴일 등. 날짜별 운영은 월별 공지 확인.",
+      "saturday": "자유수영 06:00~06:50 / 07:00~07:50 / 09:00~09:50 / 10:00~10:50 / 12:00~12:50 / 13:00~13:50 / 15:00~15:50 / 16:00~16:50",
+      "holiday": "월별 공지 확인 필요: 공식 안내에 공휴일 운영시간과 법정휴일 휴관 규정이 함께 게시되어 있음."
+    },
+    {
+      "poolId": "pc2ca19cee0",
+      "notes": "1회 이용은 샤워실·탈의실 포함 최대 3시간. 대전 서구 신갈마로230번길77 시설로 매칭.",
+      "schemaVersion": 1,
+      "submittedByName": "공식 안내 확인 (2026-11-28)",
+      "poolAddress": "대전광역시 서구 신갈마로230번길 77 (갈마동)",
+      "informationType": "free_swim_sessions",
+      "sourceType": "official_operator",
+      "schedule": {
+        "closedSundayOrdinals": [
+          2,
+          4,
+          5
+        ],
+        "holidaySessions": [
+          {
+            "access": "daily",
+            "end": "17:30",
+            "start": "06:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        "verifiedOn": "2026-11-28",
+        "holidayPolicy": "sessions",
+        "sessions": [
+          {
+            "access": "daily",
+            "end": "11:00",
+            "start": "06:00",
+            "weekdays": [
+              1,
+              3,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "17:50",
+            "start": "14:10",
+            "weekdays": [
+              1,
+              3,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "20:50",
+            "start": "19:00",
+            "weekdays": [
+              1,
+              3,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "11:00",
+            "start": "06:00",
+            "weekdays": [
+              2,
+              4
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "15:40",
+            "start": "14:10",
+            "weekdays": [
+              2,
+              4
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "20:50",
+            "start": "17:00",
+            "weekdays": [
+              2,
+              4
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "11:00",
+            "start": "06:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "17:30",
+            "start": "14:10",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "17:30",
+            "start": "06:00",
+            "weekdays": [
+              7
+            ]
+          }
+        ],
+        "closedHolidayTags": [
+          "new_year",
+          "seollal",
+          "chuseok",
+          "buddha",
+          "christmas",
+          "election"
+        ]
+      },
+      "verifiedOn": "2026-11-28",
+      "saturday": "자유수영 06:00~11:00 / 14:10~17:30",
+      "sourceUrls": [
+        "https://www.djsiseol.or.kr/portal/sub020604.asp",
+        "https://www.djsiseol.or.kr/portal/sub020603.asp",
+        "https://www.djsiseol.or.kr/portal/sub020607.asp"
+      ],
+      "updatedAt": "2026-11-27T15:40:02Z",
+      "verifiedAt": "2026-11-27T15:40:02Z",
+      "sourceUrl": "https://www.djsiseol.or.kr/portal/sub020604.asp",
+      "sourceTitle": "대전광역시시설관리공단 국민생활관 수영 강좌·시설이용·오시는길",
+      "closedDays": "매월 둘째·넷째·다섯째 일요일, 신정·설날연휴·추석연휴·부처님오신날·성탄절·선거일. 화·목 15:40~17:00 클린타임 이용 불가.",
+      "poolName": "올림픽기념국민생활관",
+      "sunday": "첫째·셋째 일요일 운영 시 자유수영 06:00~17:30 (정기·특별휴관일 제외)",
+      "weekday": "자유수영 월·수·금 06:00~11:00 / 14:10~17:50 / 19:00~20:50; 화·목 06:00~11:00 / 14:10~15:40 / 17:00~20:50",
+      "holiday": "운영하는 공휴일 자유수영 06:00~17:30. 신정·설/추석연휴·부처님오신날·성탄절·선거일 등 휴관."
+    },
+    {
+      "poolId": "pce5ea3957f",
+      "verifiedOn": "2026-11-28",
+      "poolName": "동작삼일수영장",
+      "verifiedAt": "2026-11-27T15:40:02Z",
+      "schemaVersion": 1,
+      "sourceUrls": [
+        "https://sports.idongjak.or.kr/home/105"
+      ],
+      "closedDays": "법정공휴일, 대체공휴일 및 일요일 (매월 세 번째 일요일만 운영).",
+      "sourceTitle": "동작구시설관리공단 동작삼일수영장 이용안내",
+      "saturday": "일일 자유수영 13:00~14:50 / 15:00~16:50",
+      "sunday": "매월 세 번째 일요일만 자유수영 09:00~10:50 / 11:00~12:50 / 13:00~14:50 / 15:00~16:50",
+      "weekday": "일일 자유수영: 월·수·금 08:00~08:50은 여성 전용 / 화·목 08:00~08:50은 누구나 / 월~금 14:00~14:50 / 금 19:00~21:50",
+      "holiday": "법정공휴일·대체공휴일 휴관",
+      "schedule": {
+        "sessions": [
+          {
+            "access": "daily",
+            "end": "08:50",
+            "restriction": "여성 전용",
+            "start": "08:00",
+            "weekdays": [
+              1,
+              3,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "08:50",
+            "start": "08:00",
+            "weekdays": [
+              2,
+              4
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "14:50",
+            "start": "14:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "21:50",
+            "start": "19:00",
+            "weekdays": [
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "14:50",
+            "start": "13:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "16:50",
+            "start": "15:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "10:50",
+            "start": "09:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "12:50",
+            "start": "11:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "14:50",
+            "start": "13:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "16:50",
+            "start": "15:00",
+            "weekdays": [
+              7
+            ]
+          }
+        ],
+        "holidayPolicy": "closed",
+        "verifiedOn": "2026-11-28",
+        "closedSundayOrdinals": [
+          1,
+          2,
+          4,
+          5
+        ]
+      },
+      "sourceType": "official_operator",
+      "updatedAt": "2026-11-27T15:40:02Z",
+      "sourceUrl": "https://sports.idongjak.or.kr/home/105",
+      "informationType": "free_swim_sessions",
+      "poolAddress": "서울특별시 동작구 사당로27길 103",
+      "submittedByName": "공식 안내 확인 (2026-11-28)"
+    },
+    {
+      "poolId": "pcf06a92d22",
+      "verifiedOn": "2026-11-28",
+      "sourceUrls": [
+        "https://spart.gys.or.kr/group02/list_program.php?SportsCD=01",
+        "https://spart.gys.or.kr/group02/page011.php",
+        "https://spart.gys.or.kr/group01/page03_04.php"
+      ],
+      "verifiedAt": "2026-11-27T15:40:02Z",
+      "weekday": "월정기 자유수영(회원 등록 필요) A 06:00~08:50 / B 11:00~13:50 / C 14:00~16:50 / D 17:00~20:50. 지정 프로그램 이용 조건 확인.",
+      "poolName": "꽃우물수영장",
+      "poolAddress": "경기도 고양시 덕양구 어울림로 33",
+      "closedDays": "매월 첫째 주 월요일·셋째 주 화요일 (첫째 주는 일요일이 있는 주 기준), 새해 첫날·설/추석 연휴 등. 행사·수영대회 시 토·일·공휴일 이용 제한 가능.",
+      "notes": "월정기 자유수영 시간만 확인. 일일입장 및 주말 회차는 확인되지 않아 게시하지 않음.",
+      "schedule": {
+        "sessions": [
+          {
+            "access": "monthly",
+            "end": "08:50",
+            "start": "06:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "monthly",
+            "end": "13:50",
+            "start": "11:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "monthly",
+            "end": "16:50",
+            "start": "14:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "monthly",
+            "end": "20:50",
+            "start": "17:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "holidayPolicy": "unknown",
+        "verifiedOn": "2026-11-28",
+        "requiresConfirmation": true
+      },
+      "schemaVersion": 1,
+      "sourceUrl": "https://spart.gys.or.kr/group02/list_program.php?SportsCD=01",
+      "updatedAt": "2026-11-27T15:40:02Z",
+      "sourceType": "official_operator",
+      "informationType": "monthly_free_swim_partial",
+      "sourceTitle": "고양도시관리공사 어울림누리 꽃우물수영장 프로그램·수강종합안내",
+      "submittedByName": "공식 안내 확인 (2026-11-28)"
+    },
+    {
+      "poolId": "peb1bd96b59",
+      "schemaVersion": 1,
+      "sourceTitle": "시립노원청소년센터 자유수영 프로그램 안내",
+      "sourceType": "official_operator",
+      "submittedByName": "공식 운영기관 안내",
+      "sourceUrl": "https://youthcenter.or.kr/79",
+      "informationType": "free_swim_sessions",
+      "updatedAt": "2026-11-28T05:49:56.406Z",
+      "schedule": {
+        "entryConditions": [
+          "11:30부터 발권, 11:40부터 입장",
+          "발권 전 안전사고 대비 신청서 작성 · 센터 킥판 등 사용 불가",
+          "매월 마지막 주 휴장일은 별도 공지 확인 필요"
+        ],
+        "requiresConfirmation": true,
+        "sessions": [
+          {
+            "access": "daily",
+            "end": "12:50",
+            "restriction": "1·2·3레인만 이용 · 월별 환경미화 휴장일 확인",
+            "start": "12:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "verifiedOn": "2026-11-28",
+        "holidayPolicy": "closed",
+        "closedWeekdays": [
+          6,
+          7
+        ]
+      },
+      "notes": "월별 환경미화 날짜가 확정되지 않아 오늘 회차는 확인 필요로 처리. 일반 시간표와 실제 개방일을 구분.",
+      "saturday": "자유수영 미운영",
+      "verifiedOn": "2026-11-28",
+      "evidenceIds": [
+        "nowon_swim"
+      ],
+      "sourceUrls": [
+        "https://youthcenter.or.kr/79"
+      ],
+      "verifiedAt": "2026-11-28T05:49:56.406Z",
+      "poolAddress": "서울특별시 노원구 덕릉로70길 99",
+      "sunday": "자유수영 미운영",
+      "weekday": "일일 자유수영 월~금 12:00~12:50 (1·2·3레인 이용)",
+      "poolName": "노원청소년센터수영장",
+      "holiday": "국경일 및 대체공휴일 휴관",
+      "closedDays": "토·일 자유수영 미운영. 매월 마지막 주 환경미화로 하루 휴장하며 날짜는 월별 별도 공지."
+    },
+    {
+      "poolId": "pebb077a993",
+      "sourceUrl": "https://sport.gssi.or.kr/page/sisul/07/",
+      "sourceType": "official_operator",
+      "updatedAt": "2026-11-27T15:27:09Z",
+      "submittedByName": "공식 안내 확인 (2026-11-28)",
+      "sunday": "휴관",
+      "sourceTitle": "강서구시설관리공단 공항동문화체육센터 시설소개",
+      "schedule": {
+        "sessions": [],
+        "holidayPolicy": "closed",
+        "closedWeekdays": [
+          7
+        ],
+        "verifiedOn": "2026-11-28"
+      },
+      "informationType": "facility_hours",
+      "poolName": "공항동문화체육센터",
+      "sourceUrls": [
+        "https://sport.gssi.or.kr/page/sisul/07/"
+      ],
+      "verifiedAt": "2026-11-27T15:27:09Z",
+      "schemaVersion": 1,
+      "verifiedOn": "2026-11-28",
+      "poolAddress": "서울특별시 강서구 송정로 45  (공항동)",
+      "saturday": "운영 09:00~11:50 / 13:00~15:50 (자유수영·접수 조건 별도 확인)",
+      "holiday": "휴관",
+      "weekday": "운영 06:00~21:50 (자유수영 회차는 별도 확인)",
+      "closedDays": "매주 일요일 및 공휴일. 재난·시설 보수 등으로 임시 휴관 가능."
+    },
+    {
+      "poolId": "pfad92ab968",
+      "sourceType": "official_operator",
+      "informationType": "free_swim_sessions",
+      "sunday": "자유수영 09:00~10:50 / 12:00~13:50 / 15:00~16:50 (매월 마지막 주 일요일 휴관)",
+      "submittedByName": "공식 안내 확인 (2026-11-28)",
+      "schedule": {
+        "sessions": [
+          {
+            "access": "daily",
+            "end": "08:50",
+            "start": "08:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "12:50",
+            "start": "12:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "21:50",
+            "restriction": "야간 발권·입장 21:10 마감",
+            "start": "21:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "08:50",
+            "start": "07:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "11:50",
+            "start": "10:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "14:50",
+            "start": "13:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "17:50",
+            "start": "16:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "20:50",
+            "start": "19:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "10:50",
+            "start": "09:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "13:50",
+            "start": "12:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "16:50",
+            "start": "15:00",
+            "weekdays": [
+              7
+            ]
+          }
+        ],
+        "holidayPolicy": "sessions",
+        "holidaySessions": [
+          {
+            "access": "daily",
+            "end": "10:50",
+            "start": "09:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "13:50",
+            "start": "12:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "16:50",
+            "start": "15:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        "verifiedOn": "2026-11-28",
+        "closedLastSunday": true
+      },
+      "poolAddress": "서울특별시 마포구 대흥로20길 28",
+      "holiday": "자유수영 09:00~10:50 / 12:00~13:50 / 15:00~16:50 (별도 휴관 공지 우선)",
+      "verifiedAt": "2026-11-27T15:27:09Z",
+      "weekday": "자유수영 08:00~08:50 / 12:00~12:50 / 21:00~21:50 (야간 발권·입장 21:10 마감)",
+      "sourceUrls": [
+        "https://www.mfac.or.kr/academy/msport.jsp"
+      ],
+      "saturday": "자유수영 07:00~08:50 / 10:00~11:50 / 13:00~14:50 / 16:00~17:50 / 19:00~20:50",
+      "updatedAt": "2026-11-27T15:27:09Z",
+      "verifiedOn": "2026-11-28",
+      "schemaVersion": 1,
+      "sourceUrl": "https://www.mfac.or.kr/academy/msport.jsp",
+      "sourceTitle": "마포문화재단 생활체육·수영 자유이용 안내",
+      "poolName": "마포아트센터수영장",
+      "closedDays": "매월 마지막 주 일요일. 임시 휴관·운영 변경은 공식 공지 확인."
+    },
+    {
+      "poolId": "pfc40a39ccb",
+      "sourceType": "official_operator",
+      "poolAddress": "사당동 248-6",
+      "sunday": "매월 첫 번째 일요일만 자유수영 09:00~10:50 / 11:00~12:50 / 13:00~14:50 / 15:00~16:50",
+      "schedule": {
+        "sessions": [
+          {
+            "access": "daily",
+            "end": "13:50",
+            "start": "13:00",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "19:50",
+            "start": "19:00",
+            "weekdays": [
+              2,
+              4
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "21:50",
+            "start": "19:00",
+            "weekdays": [
+              5
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "14:50",
+            "start": "13:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "16:50",
+            "start": "15:00",
+            "weekdays": [
+              6
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "10:50",
+            "start": "09:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "12:50",
+            "start": "11:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "14:50",
+            "start": "13:00",
+            "weekdays": [
+              7
+            ]
+          },
+          {
+            "access": "daily",
+            "end": "16:50",
+            "start": "15:00",
+            "weekdays": [
+              7
+            ]
+          }
+        ],
+        "closedSundayOrdinals": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "verifiedOn": "2026-11-28",
+        "holidayPolicy": "closed"
+      },
+      "poolName": "사당문화회관",
+      "verifiedAt": "2026-11-27T15:27:09Z",
+      "informationType": "free_swim_sessions",
+      "schemaVersion": 1,
+      "sourceUrls": [
+        "https://sports.idongjak.or.kr/home/65",
+        "https://sports.idongjak.or.kr/home/68"
+      ],
+      "sourceTitle": "동작구시설관리공단 사당문화회관 이용안내·위치",
+      "verifiedOn": "2026-11-28",
+      "submittedByName": "공식 안내 확인 (2026-11-28)",
+      "weekday": "일일 자유수영 월~금 13:00~13:50 / 화·목 19:00~19:50 / 금 19:00~21:50",
+      "sourceUrl": "https://sports.idongjak.or.kr/home/65",
+      "saturday": "일일 자유수영 13:00~14:50 / 15:00~16:50",
+      "updatedAt": "2026-11-27T15:27:09Z",
+      "holiday": "휴관",
+      "closedDays": "법정공휴일 및 일요일 (매월 첫 번째 일요일만 운영)."
+    }
+  ]
+}

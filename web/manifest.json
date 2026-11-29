@@ -1,6 +1,6 @@
 {
-    "name": "myswimmingpool",
-    "short_name": "myswimmingpool",
+    "name": "우리동네수영장",
+    "short_name": "우리동네수영장",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

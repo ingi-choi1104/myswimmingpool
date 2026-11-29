@@ -18,7 +18,7 @@ class DatabaseHelper {
     final path = join(dbPath, fileName);
     return await openDatabase(
       path,
-      version: 4,
+      version: 5,
       onCreate: _createDB,
       onUpgrade: _upgradeDB,
     );
@@ -28,6 +28,7 @@ class DatabaseHelper {
     await db.execute('''
       CREATE TABLE swimming_pools (
         id INTEGER PRIMARY KEY AUTOINCREMENT,
+        pool_id TEXT,
         name TEXT NOT NULL,
         address TEXT NOT NULL,
         region TEXT NOT NULL,
@@ -60,6 +61,11 @@ class DatabaseHelper {
     if (oldVersion < 4) {
       await db.execute(
           'ALTER TABLE swimming_pools ADD COLUMN price_info TEXT');
+    }
+    if (oldVersion < 5) {
+      // 안정적 수영장 식별자. 값은 pools.json 재로드 시 채워진다.
+      await db.execute(
+          'ALTER TABLE swimming_pools ADD COLUMN pool_id TEXT');
     }
   }
 
@@ -147,6 +153,30 @@ class DatabaseHelper {
       'swimming_pools',
       where: 'region = ?$laneWhere',
       whereArgs: [region],
+      orderBy: 'name',
+    );
+    return maps.map(SwimmingPool.fromMap).toList();
+  }
+
+  Future<List<String>> getCitiesByRegion(String region) async {
+    final db = await database;
+    final maps = await db.rawQuery(
+      'SELECT DISTINCT city FROM swimming_pools WHERE region = ? ORDER BY city',
+      [region],
+    );
+    return maps.map((m) => m['city'] as String).toList();
+  }
+
+  Future<List<SwimmingPool>> getPoolsByCity(String region, String city,
+      {bool missingLaneOnly = false}) async {
+    final db = await database;
+    final laneWhere = missingLaneOnly
+        ? ' AND (lane_length IS NULL OR lane_count IS NULL)'
+        : '';
+    final maps = await db.query(
+      'swimming_pools',
+      where: 'region = ? AND city = ?$laneWhere',
+      whereArgs: [region, city],
       orderBy: 'name',
     );
     return maps.map(SwimmingPool.fromMap).toList();
