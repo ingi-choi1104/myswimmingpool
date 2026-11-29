@@ -1,10 +1,18 @@
+import '../services/operation_catalog.dart';
+import '../services/operation_report_service.dart';
+import '../services/usage_metrics.dart';
+import '../widgets/operation_summary.dart';
+import '../models/swim_schedule.dart';
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import '../models/swimming_pool.dart';
 import '../models/review.dart';
+import '../models/pool_operation.dart';
+import '../services/pool_operation_service.dart';
 import '../services/auth_service.dart';
 import '../services/review_service.dart';
+import '../services/favorites_service.dart';
 import '../utils/kakao_map_launcher.dart';
 import '../widgets/ad_banner.dart';
 
@@ -18,11 +26,25 @@ class PoolDetailScreen extends StatefulWidget {
 
 class _PoolDetailScreenState extends State<PoolDetailScreen> {
   late SwimmingPool _pool;
+  bool _isFavorite = false;
 
   @override
   void initState() {
     super.initState();
     _pool = widget.pool;
+    UsageMetrics.instance.poolViewed(_pool);
+    _isFavorite = FavoritesService.isFavorite(_pool.stableKey);
+  }
+
+  Future<void> _toggleFavorite() async {
+    final added = await FavoritesService.toggle(_pool.stableKey);
+    UsageMetrics.instance.favoriteChanged(_pool, added);
+    if (!mounted) return;
+    setState(() => _isFavorite = added);
+    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+      content: Text(added ? '즐겨찾기에 추가했습니다' : '즐겨찾기에서 제거했습니다'),
+      duration: const Duration(seconds: 1),
+    ));
   }
 
   Future<void> _sendSuggestionEmail() async {
@@ -31,12 +53,15 @@ class _PoolDetailScreenState extends State<PoolDetailScreen> {
       '수영장명: ${_pool.name}\n주소: ${_pool.address}\n\n제안 내용:\n',
     );
     final uri = Uri.parse('mailto:no21kg@gmail.com?subject=$subject&body=$body');
-    if (await canLaunchUrl(uri)) {
-      await launchUrl(uri);
-    } else if (mounted) {
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('이메일 앱을 열 수 없습니다.')),
-      );
+    try {
+      final launched = await launchUrl(uri);
+      if (!launched) throw Exception('launchUrl returned false');
+    } catch (e) {
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          const SnackBar(content: Text('이메일 앱을 열 수 없습니다.')),
+        );
+      }
     }
   }
 
@@ -54,10 +79,20 @@ class _PoolDetailScreenState extends State<PoolDetailScreen> {
               delegate: SliverChildListDelegate([
                 const SizedBox(height: 20),
                 // 레인 정보
-                _pool.hasLaneInfo ? _LaneCard(pool: _pool) : _MissingLaneCard(onSuggest: _sendSuggestionEmail),
+                (_pool.laneLength != null || _pool.laneCount != null)
+                    ? _LaneCard(
+                        pool: _pool,
+                        onSuggest: (_pool.laneLength == null || _pool.laneCount == null)
+                            ? _sendSuggestionEmail
+                            : null,
+                      )
+                    : _MissingLaneCard(onSuggest: _sendSuggestionEmail),
                 const SizedBox(height: 14),
                 // 카카오 지도 버튼
                 _KakaoMapButton(pool: _pool),
+                const SizedBox(height: 14),
+                // 운영 정보(운영시간·휴관일)
+                _OperationSection(pool: _pool),
                 const SizedBox(height: 14),
                 // 위치 정보
                 _InfoCard(
@@ -103,7 +138,7 @@ class _PoolDetailScreenState extends State<PoolDetailScreen> {
                 ]),
                 const SizedBox(height: 20),
                 // 리뷰 섹션
-                _ReviewSection(poolId: _pool.id!),
+                _ReviewSection(poolId: _pool.stableKey),
               ]),
             ),
           ),
@@ -113,7 +148,7 @@ class _PoolDetailScreenState extends State<PoolDetailScreen> {
   }
 
   Widget _buildSliverHeader(BuildContext context) {
-    final laneColor = _pool.hasLaneInfo
+    final laneColor = _pool.laneLength != null
         ? (_pool.laneLength == 50 ? const Color(0xFF1565C0) : const Color(0xFF00838F))
         : const Color(0xFF546E7A);
 
@@ -128,9 +163,24 @@ class _PoolDetailScreenState extends State<PoolDetailScreen> {
       ),
       actions: [
         IconButton(
-          icon: const Icon(Icons.tips_and_updates_outlined, color: Colors.white),
-          tooltip: '정보 수정 제안',
-          onPressed: _sendSuggestionEmail,
+          icon: Icon(_isFavorite ? Icons.star_rounded : Icons.star_border_rounded,
+              color: _isFavorite ? const Color(0xFFFFD54F) : Colors.white),
+          tooltip: _isFavorite ? '즐겨찾기 해제' : '즐겨찾기',
+          onPressed: _toggleFavorite,
+        ),
+        Padding(
+          padding: const EdgeInsets.symmetric(vertical: 8, horizontal: 8),
+          child: TextButton.icon(
+            onPressed: _sendSuggestionEmail,
+            icon: const Icon(Icons.tips_and_updates_outlined, size: 18, color: Colors.white),
+            label: const Text('제안하기',
+                style: TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: Colors.white)),
+            style: TextButton.styleFrom(
+              backgroundColor: Colors.white.withValues(alpha: 0.2),
+              padding: const EdgeInsets.symmetric(horizontal: 12),
+              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
+            ),
+          ),
         ),
       ],
       flexibleSpace: FlexibleSpaceBar(
@@ -170,41 +220,57 @@ class _PoolDetailScreenState extends State<PoolDetailScreen> {
 
 class _LaneCard extends StatelessWidget {
   final SwimmingPool pool;
-  const _LaneCard({required this.pool});
+  final VoidCallback? onSuggest;
+  const _LaneCard({required this.pool, this.onSuggest});
 
   Color get _color => pool.laneLength == 50 ? const Color(0xFF1565C0) : const Color(0xFF00838F);
 
   @override
   Widget build(BuildContext context) {
-    return Container(
-      padding: const EdgeInsets.all(20),
-      decoration: BoxDecoration(
-        gradient: LinearGradient(
-          colors: [_color, _color.withValues(alpha: 0.75)],
-          begin: Alignment.topLeft, end: Alignment.bottomRight,
-        ),
-        borderRadius: BorderRadius.circular(16),
-        boxShadow: [BoxShadow(color: _color.withValues(alpha: 0.3), blurRadius: 16, offset: const Offset(0, 6))],
-      ),
-      child: Row(
-        children: [
-          Expanded(
-            child: _LaneStat(
-              icon: Icons.straighten_rounded,
-              value: '${pool.laneLength!.toInt()}m',
-              label: '레인 길이',
+    return Column(
+      children: [
+        Container(
+          padding: const EdgeInsets.all(20),
+          decoration: BoxDecoration(
+            gradient: LinearGradient(
+              colors: [_color, _color.withValues(alpha: 0.75)],
+              begin: Alignment.topLeft, end: Alignment.bottomRight,
             ),
+            borderRadius: BorderRadius.circular(16),
+            boxShadow: [BoxShadow(color: _color.withValues(alpha: 0.3), blurRadius: 16, offset: const Offset(0, 6))],
           ),
-          Container(width: 1, height: 48, color: Colors.white.withValues(alpha: 0.3)),
-          Expanded(
-            child: _LaneStat(
-              icon: Icons.view_column_outlined,
-              value: '${pool.laneCount}레인',
-              label: '레인 수',
+          child: Row(
+            children: [
+              Expanded(
+                child: _LaneStat(
+                  icon: Icons.straighten_rounded,
+                  value: pool.laneLength != null ? '${pool.laneLength!.toInt()}m' : '미확인',
+                  label: '레인 길이',
+                ),
+              ),
+              Container(width: 1, height: 48, color: Colors.white.withValues(alpha: 0.3)),
+              Expanded(
+                child: _LaneStat(
+                  icon: Icons.view_column_outlined,
+                  value: pool.laneCount != null ? '${pool.laneCount}레인' : '?레인',
+                  label: '레인 수',
+                ),
+              ),
+            ],
+          ),
+        ),
+        if (onSuggest != null) ...[
+          const SizedBox(height: 10),
+          SizedBox(
+            width: double.infinity,
+            child: FilledButton.tonalIcon(
+              onPressed: onSuggest,
+              icon: const Icon(Icons.send_rounded, size: 16),
+              label: const Text('레인 정보 제안하기', style: TextStyle(fontWeight: FontWeight.w600)),
             ),
           ),
         ],
-      ),
+      ],
     );
   }
 }
@@ -387,10 +453,367 @@ class _Row extends StatelessWidget {
   }
 }
 
+// ── 운영 정보 섹션 ─────────────────────────────────────────
+
+class _OperationSection extends StatefulWidget {
+  final SwimmingPool pool;
+  const _OperationSection({required this.pool});
+
+  @override
+  State<_OperationSection> createState() => _OperationSectionState();
+}
+
+class _OperationSectionState extends State<_OperationSection> {
+  @override
+  Widget build(BuildContext context) {
+    return AnimatedBuilder(
+      animation: OperationCatalog.instance,
+      builder: (context, _) {
+        final op = OperationCatalog.instance.operations[widget.pool.stableKey];
+        final hasInfo = op != null && op.hasAnyInfo;
+        return _InfoCard(
+          icon: Icons.schedule_rounded,
+          title: '운영 정보',
+          children: [
+            if (!hasInfo)
+              const Padding(
+                padding: EdgeInsets.only(bottom: 4),
+                child: Text('등록된 운영 정보가 없습니다.\n운영시간을 알고 계시면 알려주세요!',
+                    style: TextStyle(fontSize: 13, color: Color(0xFF8888AA), height: 1.4)),
+              )
+            else ...[
+              OperationSummary(operation: op, calendar: OperationCatalog.instance.calendar, showToday: true),
+              if (op.verifiedOn != null) Text('공식 확인일: ${dateKey(op.verifiedOn!)}', style: const TextStyle(fontSize: 12)),
+              if (op.sourceTitle != null) Text(op.sourceTitle!, style: const TextStyle(fontSize: 12)),
+              if (op.sourceUri != null) TextButton.icon(
+                icon: const Icon(Icons.open_in_new, size: 16), label: const Text('공식 안내 원문'),
+                onPressed: () async {
+                  try {
+                    if (await launchUrl(op.sourceUri!, mode: LaunchMode.externalApplication)) {
+                      UsageMetrics.instance.sourceOpened(widget.pool);
+                    } else { throw StateError('unavailable'); }
+                  } catch (_) {
+                    if (context.mounted) ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('공식 안내를 열 수 없습니다.')));
+                  }
+                }),
+              ...op.hourRows.map((r) => _Row(label: r.$1, value: r.$2)),
+              if (op.closedDays != null) _Row(label: '휴관일', value: op.closedDays!),
+              const SizedBox(height: 8),
+              if (op.verifiedOn == null) _FreshnessLine(op: op),
+              TextButton.icon(onPressed: _reportIssue, icon: const Icon(Icons.flag_outlined, size: 16), label: const Text('운영 정보 오류 신고')),
+            ],
+            const SizedBox(height: 10),
+            SizedBox(
+              width: double.infinity,
+              child: FilledButton.tonalIcon(
+                onPressed: () => _startSubmit(op),
+                icon: Icon(hasInfo ? Icons.edit_rounded : Icons.add_rounded, size: 16),
+                label: Text(
+                  PoolOperationService.isAdmin
+                      ? (hasInfo ? '운영 정보 수정' : '운영 정보 입력')
+                      : (hasInfo ? '수정 제안하기' : '운영 정보 제안하기'),
+                  style: const TextStyle(fontWeight: FontWeight.w600),
+                ),
+              ),
+            ),
+          ],
+        );
+      },
+    );
+  }
+
+  Future<void> _reportIssue() async {
+    final reason = await showModalBottomSheet<String>(context: context, builder: (ctx) => SafeArea(
+      child: Column(mainAxisSize: MainAxisSize.min, children: [
+        const Padding(padding: EdgeInsets.all(16), child: Text('어떤 정보가 다른가요?')),
+        for (final e in OperationReportService.reasons.entries)
+          ListTile(title: Text(e.value), onTap: () => Navigator.pop(ctx, e.key)),
+      ])));
+    if (reason == null) return;
+    try {
+      if (!AuthService.isSignedIn && await AuthService.signInWithGoogle() == null) return;
+      await OperationReportService.submit(widget.pool, reason);
+      UsageMetrics.instance.reportSubmitted(widget.pool, reason);
+      if (mounted) ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('신고를 접수했습니다. 확인 후 수정하겠습니다.')));
+    } catch (_) {
+      if (mounted) ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('신고를 접수하지 못했습니다. 다시 시도해주세요.')));
+    }
+  }
+
+  /// 로그인 → 닉네임 확인 → 입력 폼
+  Future<void> _startSubmit(PoolOperation? current) async {
+    if (!AuthService.isSignedIn) {
+      try {
+        final user = await AuthService.signInWithGoogle();
+        if (user == null) return;
+      } catch (e) {
+        debugPrint('운영정보 로그인 실패: $e');
+        if (mounted) {
+          ScaffoldMessenger.of(context).showSnackBar(
+            const SnackBar(content: Text('로그인에 실패했습니다.')),
+          );
+        }
+        return;
+      }
+    }
+    if (!mounted) return;
+
+    var nickname = await AuthService.getNickname();
+    if (!mounted) return;
+    if (nickname == null || nickname.isEmpty) {
+      nickname = await _askNickname();
+      if (nickname == null || !mounted) return;
+    }
+    await _showForm(current, nickname);
+  }
+
+  /// 닉네임이 없으면 입력받아 저장하고 반환
+  Future<String?> _askNickname() async {
+    final controller = TextEditingController();
+    final result = await showModalBottomSheet<String>(
+      context: context,
+      isScrollControlled: true,
+      backgroundColor: Colors.transparent,
+      builder: (ctx) => Container(
+        padding: EdgeInsets.fromLTRB(20, 24, 20,
+            MediaQuery.of(ctx).viewInsets.bottom + MediaQuery.of(ctx).padding.bottom + 20),
+        decoration: const BoxDecoration(
+          color: Colors.white,
+          borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
+        ),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            const Text('닉네임 등록',
+                style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700, color: Color(0xFF1A1A2E))),
+            const SizedBox(height: 8),
+            const Text('제공자로 표시될 닉네임을 입력해주세요.',
+                style: TextStyle(fontSize: 13, color: Color(0xFF8888AA))),
+            const SizedBox(height: 16),
+            TextField(
+              controller: controller,
+              maxLength: 20,
+              autofocus: true,
+              decoration: InputDecoration(
+                hintText: '닉네임 (2~20자)',
+                hintStyle: const TextStyle(color: Color(0xFFBBC4D8)),
+                filled: true,
+                fillColor: const Color(0xFFF0F4FF),
+                border: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(12), borderSide: BorderSide.none),
+                contentPadding: const EdgeInsets.all(14),
+              ),
+            ),
+            SizedBox(
+              width: double.infinity,
+              child: FilledButton(
+                onPressed: () {
+                  final v = controller.text.trim();
+                  if (v.length < 2) {
+                    ScaffoldMessenger.of(ctx).showSnackBar(
+                      const SnackBar(content: Text('닉네임은 2자 이상 입력해주세요.')),
+                    );
+                    return;
+                  }
+                  Navigator.pop(ctx, v);
+                },
+                child: const Text('등록하고 계속'),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+    controller.dispose();
+    if (result != null) await AuthService.setNickname(result);
+    return result;
+  }
+
+  Future<void> _showForm(PoolOperation? current, String nickname) async {
+    final weekday = TextEditingController(text: current?.weekday ?? '');
+    final saturday = TextEditingController(text: current?.saturday ?? '');
+    final sunday = TextEditingController(text: current?.sunday ?? '');
+    final holiday = TextEditingController(text: current?.holiday ?? '');
+    final closed = TextEditingController(text: current?.closedDays ?? '');
+    final isAdmin = PoolOperationService.isAdmin;
+
+    final confirmed = await showModalBottomSheet<bool>(
+      context: context,
+      isScrollControlled: true,
+      backgroundColor: Colors.transparent,
+      builder: (ctx) => Container(
+        padding: EdgeInsets.fromLTRB(20, 20, 20,
+            MediaQuery.of(ctx).viewInsets.bottom + MediaQuery.of(ctx).padding.bottom + 20),
+        decoration: const BoxDecoration(
+          color: Colors.white,
+          borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
+        ),
+        child: SingleChildScrollView(
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Row(children: [
+                const Text('운영 정보',
+                    style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700, color: Color(0xFF1A1A2E))),
+                const Spacer(),
+                Text(nickname, style: const TextStyle(fontSize: 13, color: Color(0xFF8888AA))),
+              ]),
+              const SizedBox(height: 4),
+              Text(
+                isAdmin
+                    ? '입력한 내용이 바로 반영됩니다.'
+                    : '아는 항목만 채워주세요. 검토 후 반영됩니다.',
+                style: const TextStyle(fontSize: 13, color: Color(0xFF8888AA)),
+              ),
+              const SizedBox(height: 16),
+              _OpField(label: '평일', controller: weekday, hint: '예) 06:00~22:00'),
+              _OpField(label: '토요일', controller: saturday, hint: '예) 08:00~18:00'),
+              _OpField(label: '일요일', controller: sunday, hint: '예) 휴무'),
+              _OpField(label: '공휴일', controller: holiday, hint: '예) 09:00~17:00'),
+              _OpField(label: '휴관일', controller: closed, hint: '예) 매주 월요일, 1월 1일'),
+              const SizedBox(height: 6),
+              SizedBox(
+                width: double.infinity,
+                child: FilledButton(
+                  onPressed: () {
+                    final anyFilled = [weekday, saturday, sunday, holiday, closed]
+                        .any((c) => c.text.trim().isNotEmpty);
+                    if (!anyFilled) {
+                      ScaffoldMessenger.of(ctx).showSnackBar(
+                        const SnackBar(content: Text('최소 한 항목은 입력해주세요.')),
+                      );
+                      return;
+                    }
+                    Navigator.pop(ctx, true);
+                  },
+                  child: Text(isAdmin ? '반영하기' : '제안 보내기'),
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+
+    String? v(TextEditingController c) {
+      final t = c.text.trim();
+      return t.isEmpty ? null : t;
+    }
+
+    final op = PoolOperation(
+      poolId: widget.pool.stableKey,
+      weekday: v(weekday),
+      saturday: v(saturday),
+      sunday: v(sunday),
+      holiday: v(holiday),
+      closedDays: v(closed),
+    );
+    for (final c in [weekday, saturday, sunday, holiday, closed]) {
+      c.dispose();
+    }
+    if (confirmed != true) return;
+
+    try {
+      final applied = await PoolOperationService.submit(
+        poolId: widget.pool.stableKey,
+        poolName: widget.pool.name,
+        operation: op,
+        userId: AuthService.currentUser!.uid,
+        userName: nickname,
+      );
+      if (!mounted) return;
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+        content: Text(applied ? '운영 정보를 반영했습니다.' : '제안이 접수되었습니다. 검토 후 반영됩니다.'),
+      ));
+    } catch (e) {
+      debugPrint('운영정보 저장 실패: $e');
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          const SnackBar(content: Text('저장에 실패했습니다. 잠시 후 다시 시도해주세요.')),
+        );
+      }
+    }
+  }
+}
+
+class _FreshnessLine extends StatelessWidget {
+  final PoolOperation op;
+  const _FreshnessLine({required this.op});
+
+  @override
+  Widget build(BuildContext context) {
+    final stale = op.isStale;
+    final color = stale ? const Color(0xFFF57F17) : Colors.grey.shade500;
+    final parts = <String>[
+      if (op.freshnessLabel != null) op.freshnessLabel!,
+      if (op.submittedByName != null) '${op.submittedByName} 제공',
+    ];
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Row(children: [
+          Icon(stale ? Icons.warning_amber_rounded : Icons.update_rounded, size: 13, color: color),
+          const SizedBox(width: 4),
+          Expanded(child: Text(parts.join(' · '), style: TextStyle(fontSize: 11, color: color))),
+        ]),
+        if (stale)
+          Padding(
+            padding: const EdgeInsets.only(top: 2, left: 17),
+            child: Text('오래된 정보입니다. 방문 전 확인해주세요.',
+                style: TextStyle(fontSize: 11, color: color)),
+          ),
+      ],
+    );
+  }
+}
+
+class _OpField extends StatelessWidget {
+  final String label;
+  final TextEditingController controller;
+  final String hint;
+  const _OpField({required this.label, required this.controller, required this.hint});
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 10),
+      child: Row(
+        children: [
+          SizedBox(
+            width: 56,
+            child: Text(label,
+                style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: Color(0xFF4A4A6A))),
+          ),
+          Expanded(
+            child: TextField(
+              controller: controller,
+              maxLength: 500,
+              decoration: InputDecoration(
+                hintText: hint,
+                hintStyle: const TextStyle(color: Color(0xFFBBC4D8), fontSize: 13),
+                filled: true,
+                fillColor: const Color(0xFFF0F4FF),
+                counterText: '',
+                isDense: true,
+                border: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(10), borderSide: BorderSide.none),
+                contentPadding: const EdgeInsets.symmetric(horizontal: 12, vertical: 12),
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
 // ── 리뷰 섹션 ──────────────────────────────────────────────
 
 class _ReviewSection extends StatefulWidget {
-  final int poolId;
+  /// SwimmingPool.stableKey (= pools.json의 pool_id)
+  final String poolId;
   const _ReviewSection({required this.poolId});
 
   @override
@@ -517,6 +940,9 @@ class _ReviewSectionState extends State<_ReviewSection> {
             );
           },
         ),
+        // 리뷰 하단 광고
+        const SizedBox(height: 16),
+        const Center(child: AdBannerWidget()),
       ],
     );
   }
@@ -528,9 +954,10 @@ class _ReviewSectionState extends State<_ReviewSection> {
         await _ensureNicknameAndWrite(context);
       }
     } catch (e) {
+      debugPrint('Google 로그인 실패: $e');
       if (context.mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
-          const SnackBar(content: Text('로그인에 실패했습니다.')),
+          SnackBar(content: Text('로그인에 실패했습니다. ($e)')),
         );
       }
     }
@@ -621,7 +1048,12 @@ class _ReviewSectionState extends State<_ReviewSection> {
       backgroundColor: Colors.transparent,
       builder: (context) => StatefulBuilder(
         builder: (context, setSheetState) => Container(
-          padding: EdgeInsets.fromLTRB(20, 20, 20, MediaQuery.of(context).viewInsets.bottom + 20),
+          padding: EdgeInsets.fromLTRB(
+            20,
+            20,
+            20,
+            MediaQuery.of(context).viewInsets.bottom + MediaQuery.of(context).padding.bottom + 20,
+          ),
           decoration: const BoxDecoration(
             color: Colors.white,
             borderRadius: BorderRadius.vertical(top: Radius.circular(20)),

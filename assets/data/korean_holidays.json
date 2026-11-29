@@ -1,0 +1,254 @@
+{
+  "years": [
+    2026,
+    2027
+  ],
+  "sources": [
+    "https://astro.kasi.re.kr/kor/life/post/calendarData?year=2026",
+    "https://astro.kasi.re.kr/kor/life/post/calendarData?year=2027",
+    "https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyBrfNo=431"
+  ],
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "신정",
+      "tag": "new_year"
+    },
+    {
+      "date": "2026-02-16",
+      "name": "설날",
+      "tag": "seollal"
+    },
+    {
+      "date": "2026-02-17",
+      "name": "설날",
+      "tag": "seollal"
+    },
+    {
+      "date": "2026-02-18",
+      "name": "설날",
+      "tag": "seollal"
+    },
+    {
+      "date": "2026-03-01",
+      "name": "삼일절",
+      "tag": "independence"
+    },
+    {
+      "date": "2026-03-02",
+      "name": "삼일절",
+      "tag": "independence",
+      "substitute": true
+    },
+    {
+      "date": "2026-05-01",
+      "name": "노동절",
+      "tag": "labor"
+    },
+    {
+      "date": "2026-05-05",
+      "name": "어린이날",
+      "tag": "children"
+    },
+    {
+      "date": "2026-05-24",
+      "name": "부처님오신날",
+      "tag": "buddha"
+    },
+    {
+      "date": "2026-05-25",
+      "name": "부처님오신날",
+      "tag": "buddha",
+      "substitute": true
+    },
+    {
+      "date": "2026-06-03",
+      "name": "전국동시지방선거",
+      "tag": "election"
+    },
+    {
+      "date": "2026-06-06",
+      "name": "현충일",
+      "tag": "memorial"
+    },
+    {
+      "date": "2026-07-17",
+      "name": "제헌절",
+      "tag": "constitution"
+    },
+    {
+      "date": "2026-08-15",
+      "name": "광복절",
+      "tag": "liberation"
+    },
+    {
+      "date": "2026-08-17",
+      "name": "광복절",
+      "tag": "liberation",
+      "substitute": true
+    },
+    {
+      "date": "2026-09-24",
+      "name": "추석",
+      "tag": "chuseok"
+    },
+    {
+      "date": "2026-09-25",
+      "name": "추석",
+      "tag": "chuseok"
+    },
+    {
+      "date": "2026-09-26",
+      "name": "추석",
+      "tag": "chuseok"
+    },
+    {
+      "date": "2026-10-03",
+      "name": "개천절",
+      "tag": "national_foundation"
+    },
+    {
+      "date": "2026-10-05",
+      "name": "개천절",
+      "tag": "national_foundation",
+      "substitute": true
+    },
+    {
+      "date": "2026-10-09",
+      "name": "한글날",
+      "tag": "hangul"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "성탄절",
+      "tag": "christmas"
+    },
+    {
+      "date": "2027-01-01",
+      "name": "신정",
+      "tag": "new_year"
+    },
+    {
+      "date": "2027-02-06",
+      "name": "설날",
+      "tag": "seollal"
+    },
+    {
+      "date": "2027-02-07",
+      "name": "설날",
+      "tag": "seollal"
+    },
+    {
+      "date": "2027-02-08",
+      "name": "설날",
+      "tag": "seollal"
+    },
+    {
+      "date": "2027-02-09",
+      "name": "설날",
+      "tag": "seollal",
+      "substitute": true
+    },
+    {
+      "date": "2027-03-01",
+      "name": "삼일절",
+      "tag": "independence"
+    },
+    {
+      "date": "2027-05-01",
+      "name": "노동절",
+      "tag": "labor"
+    },
+    {
+      "date": "2027-05-03",
+      "name": "노동절",
+      "tag": "labor",
+      "substitute": true
+    },
+    {
+      "date": "2027-05-05",
+      "name": "어린이날",
+      "tag": "children"
+    },
+    {
+      "date": "2027-05-13",
+      "name": "부처님오신날",
+      "tag": "buddha"
+    },
+    {
+      "date": "2027-06-06",
+      "name": "현충일",
+      "tag": "memorial"
+    },
+    {
+      "date": "2027-07-17",
+      "name": "제헌절",
+      "tag": "constitution"
+    },
+    {
+      "date": "2027-07-19",
+      "name": "제헌절",
+      "tag": "constitution",
+      "substitute": true
+    },
+    {
+      "date": "2027-08-15",
+      "name": "광복절",
+      "tag": "liberation"
+    },
+    {
+      "date": "2027-08-16",
+      "name": "광복절",
+      "tag": "liberation",
+      "substitute": true
+    },
+    {
+      "date": "2027-09-14",
+      "name": "추석",
+      "tag": "chuseok"
+    },
+    {
+      "date": "2027-09-15",
+      "name": "추석",
+      "tag": "chuseok"
+    },
+    {
+      "date": "2027-09-16",
+      "name": "추석",
+      "tag": "chuseok"
+    },
+    {
+      "date": "2027-10-03",
+      "name": "개천절",
+      "tag": "national_foundation"
+    },
+    {
+      "date": "2027-10-04",
+      "name": "개천절",
+      "tag": "national_foundation",
+      "substitute": true
+    },
+    {
+      "date": "2027-10-09",
+      "name": "한글날",
+      "tag": "hangul"
+    },
+    {
+      "date": "2027-10-11",
+      "name": "한글날",
+      "tag": "hangul",
+      "substitute": true
+    },
+    {
+      "date": "2027-12-25",
+      "name": "성탄절",
+      "tag": "christmas"
+    },
+    {
+      "date": "2027-12-27",
+      "name": "성탄절",
+      "tag": "christmas",
+      "substitute": true
+    }
+  ]
+}

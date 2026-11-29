@@ -4,10 +4,12 @@ import '../models/review.dart';
 class ReviewService {
   static final _collection = FirebaseFirestore.instance.collection('reviews');
 
-  /// 특정 수영장의 리뷰 스트림 (최신순)
-  static Stream<List<Review>> reviewsStream(int poolId) {
+  /// 특정 수영장의 리뷰 스트림 (최신순).
+  /// [poolId]는 SwimmingPool.stableKey(= pools.json의 pool_id). DB의 AUTOINCREMENT
+  /// id는 데이터 동기화마다 바뀌므로 절대 쓰지 않는다.
+  static Stream<List<Review>> reviewsStream(String poolId) {
     return _collection
-        .where('poolId', isEqualTo: poolId.toString())
+        .where('poolId', isEqualTo: poolId)
         .orderBy('createdAt', descending: true)
         .snapshots()
         .map((snapshot) =>
@@ -16,7 +18,7 @@ class ReviewService {
 
   /// 리뷰 추가
   static Future<void> addReview({
-    required int poolId,
+    required String poolId,
     required String userId,
     required String userName,
     String? userPhotoUrl,
@@ -24,7 +26,7 @@ class ReviewService {
     required String content,
   }) async {
     await _collection.add({
-      'poolId': poolId.toString(),
+      'poolId': poolId,
       'userId': userId,
       'userName': userName,
       'userPhotoUrl': userPhotoUrl,

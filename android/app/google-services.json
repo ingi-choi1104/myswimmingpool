@@ -14,6 +14,14 @@
       },
       "oauth_client": [
         {
+          "client_id": "734286868808-9e70jc62theqve6j5mvsjtvqs9e041hf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.dobby.myswimmingpool",
+            "certificate_hash": "98841b4b66e8935beed1a6f5b9fb01ef16e7089c"
+          }
+        },
+        {
           "client_id": "734286868808-l3amjdk0h4r01g5o9kujj880tc645ku8.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {

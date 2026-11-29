@@ -1,6 +1,13 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
+    // 앱 소유자(관리자) 판정. 클라이언트 판정과 별개로 서버에서 강제된다.
+    function isOwner() {
+      return request.auth != null
+             && request.auth.token.email_verified == true
+             && request.auth.token.email == 'no21kg@gmail.com';
+    }
+
     match /reviews/{reviewId} {
       allow read: if true;
       allow create: if request.auth != null;
@@ -9,6 +16,48 @@ service cloud.firestore {
     match /users/{userId} {
       allow read: if true;
       allow create, update: if request.auth != null && request.auth.uid == userId;
+    }
+    // 수영장 데이터 버전/본문. 누구나 읽기 가능, 쓰기는 콘솔/관리자(서버)만.
+    match /app_config/{docId} {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    // 운영 정보(운영시간·휴관일): 확정본은 공개 읽기, 기록은 관리자만.
+    match /pool_operations/{poolId} {
+      allow read: if true;
+      allow create, update: if isOwner();
+      allow delete: if false;
+    }
+
+    match /pool_operation_reports/{reportId} {
+      allow create: if request.auth != null
+        && request.resource.data.keys().hasAll(['poolId','poolName','userId','reason','status','createdAt'])
+        && request.resource.data.keys().hasOnly(['poolId','poolName','userId','reason','status','createdAt'])
+        && request.resource.data.userId == request.auth.uid
+        && request.resource.data.poolId is string
+        && request.resource.data.poolId.size() > 0 && request.resource.data.poolId.size() <= 100
+        && request.resource.data.poolName is string
+        && request.resource.data.poolName.size() > 0 && request.resource.data.poolName.size() <= 200
+        && request.resource.data.reason in ['hours','closed','access','source']
+        && request.resource.data.status == 'pending'
+        && request.resource.data.createdAt == request.time;
+      allow read: if isOwner();
+      allow update: if isOwner()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status','resolvedAt'])
+        && request.resource.data.status == 'resolved'
+        && request.resource.data.resolvedAt == request.time;
+      allow delete: if false;
+    }
+
+    // 운영 정보 제안: 로그인 사용자가 등록, 본인/관리자만 조회, 관리자만 처리.
+    match /pool_operation_submissions/{submissionId} {
+      allow create: if request.auth != null
+                    && request.resource.data.userId == request.auth.uid;
+      allow read: if isOwner()
+                  || (request.auth != null && resource.data.userId == request.auth.uid);
+      allow update: if false;
+      allow delete: if isOwner();
     }
   }
 }
