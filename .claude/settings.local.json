@@ -29,7 +29,29 @@
       "Bash(flutter pub:*)",
       "Bash(flutter build:*)",
       "Bash(flutter analyze:*)",
-      "Bash(./gradlew signingReport)"
+      "Bash(./gradlew signingReport)",
+      "WebFetch(domain:ghdc.or.kr)",
+      "Bash(Get-ChildItem -Path \"D:\\\\Files\\\\Flutter\\\\myswimmingpool\\\\lib\" -Recurse -Directory)",
+      "Bash(Select-Object -ExpandProperty Name)",
+      "Bash(Sort-Object)",
+      "Bash(rm -rf \"D:/flutter/packages/flutter_tools/gradle/build\" && echo \"done\")",
+      "Bash(flutter clean *)",
+      "mcp__plugin_firebase_firebase__firebase_get_environment",
+      "mcp__plugin_firebase_firebase__firebase_list_apps",
+      "mcp__plugin_firebase_firebase__firebase_update_environment",
+      "mcp__plugin_firebase_firebase__firebase_create_android_sha",
+      "mcp__plugin_firebase_firebase__firebase_get_sdk_config",
+      "Bash(awk '{print \"size_bytes:\", $5}')",
+      "mcp__plugin_firebase_firebase__firebase_validate_security_rules",
+      "mcp__plugin_firebase_firebase__firebase_deploy",
+      "mcp__plugin_firebase_firebase__firebase_deploy_status",
+      "Bash(gcloud --version)",
+      "Bash(gcloud auth *)",
+      "Bash(curl -s \"https://www.googleapis.com/oauth2/v1/userinfo?access_token=$\\(gcloud auth application-default print-access-token \\)\")",
+      "Bash(curl -s -o /dev/null -w 'HTTP %{http_code}\\\\n' -H 'Authorization: Bearer __TRACKED_VAR__' 'https://firestore.googleapis.com/v1/projects/myswimmingpool-8cbb7/databases/\\(default\\)/documents/app_config/pools_meta')",
+      "Bash(curl -s -H 'Authorization: Bearer __CMDSUB_OUTPUT__' 'https://firestore.googleapis.com/v1/projects/myswimmingpool-8cbb7/databases/\\(default\\)/documents/app_config/pools_meta')",
+      "Bash(gcloud config *)",
+      "Bash(curl -s -w '\\\\nHTTP %{http_code}\\\\n' 'https://firestore.googleapis.com/v1/projects/myswimmingpool-8cbb7/databases/\\(default\\)/documents/app_config/pools_meta?key=AIzaSyBmAU-lm2zNg7Z-IWB17S1WoFiOAaxRcrQ')"
     ]
   }
 }

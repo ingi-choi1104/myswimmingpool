@@ -51,3 +51,8 @@ android/key.properties
 
 # 수집한 외부 웹페이지 사본(저작권·용량) — 로컬 보관만
 research/
+
+# 서비스 계정 키 (절대 커밋 금지)
+*-service-account*.json
+play-publisher*.json
+.secrets/
